@@ -1,0 +1,1405 @@
+ID,Name,Category,Series,Class,Type,Slots,Max_Power,Max_Attack,Max_Defense,Ability,amiibo
+18,Super Mushroom,Support,Super Mario Series,★★,,-1,Stats ↑ after Eating,✗,✗,✗,
+19,Fire Flower,Support,Super Mario Series,★,,-1,✗,✓[1],✗,✗,
+20,Super Star,Support,Super Mario Series,★★★,,-2,✓,✗,✗,✗,
+21,Metal Mario,Primary,Super Mario Series,★★★,,1,8156,1539,6156,Weight ↑,✗
+22,Boo Mario,Support,Super Mario Series,★,,-1,Lightweight,✗,✗,✗,
+23,Rock Mario,Support,Super Mario Series,★★,,-1,✓,✗,✗,✗,
+24,Gold Mario,Support,Super Mario Series,★★★★,,-3,✗,✗,✗,✗,
+25,Fox Luigi,Support,Super Mario Series,★★★,,-1,✓,✗,✗,✗,
+26,Flying Squirrel Toad,Support,Super Mario Series,★★,,-1,✓,✗,✗,✗,
+27,Baby Peach,Support,Super Mario Series,★★,,-1,✓,✗,✗,✗,
+28,Cat Princess Peach,Primary,Super Mario Series,★★★,,3,9346,4853,4134,Weight ↓,✗
+29,Peach (Wedding),Support,Super Mario Series,★★★,,-2,Critical-Health Healing,✓,✗,✗,
+30,Bowser (Wedding),Primary,Super Mario Series,★★★,,2,8516,5536,2980,[none],✓
+31,Toad,Primary,Super Mario Series,★★,,3,5727,2520,3207,Can Be Enhanced at Lv. 99,✓
+32,Captain Toad,Primary,Captain Toad: Treasure Tracker Series,★★★,,3,9453,4454,4636,Item Gravitation,✗
+33,Toadette,Master,Captain Toad: Treasure Tracker Series,,✗,0,✗,✗,✗,,
+34,Toadsworth,Support,Super Mario Series,★,,-1,Ramblin' Evil Mushroom Equipped,✗,✗,✗,
+35,Waluigi,Primary,Super Mario Series,★★★,,3,8579,5362,2887,Foot Attack ↑,✓
+36,Goomba,Primary,Super Mario Series,★,,2,3758,1807,1807,Foot Attack ↑,✓
+37,Koopa Troopa,Support,Super Mario Series,★,,-1,Green Shell Equipped,✗,✗,✗,
+38,Hammer Bro,Primary,Super Mario Series,★★,,1,6212,4103,1758,Jump ↑,✗
+39,Lakitu & Spiny,Primary,Super Mario Series,★★,,3,6434,3279,2908,Weight ↓,✗
+40,Blooper,Primary,Super Mario Series,★,,1,5974,2384,3361,Weight ↓,✗
+41,Bullet Bill,Primary,Super Mario Series,★,,1,4530,2877,1653,Can Be Enhanced at Lv. 99,✗
+42,Banzai Bill,Primary,Super Mario Series,★★,,1,7475,4708,2480,Impact Run,✗
+43,Shy Guy,Primary,Super Mario Series,★,,2,3979,2085,1741,Fist Attack ↑,✗
+44,Pidgit,Support,Super Mario Series,★★,,-1,Air Attack ↑,✓,✗,✗,
+45,Birdo,Primary,Super Mario Series,★★★,,2,8516,3917,4599,[none],✗
+46,Mouser,Primary,Super Mario Series,★,,1,5548,2885,2663,[none],✗
+47,Wart,Primary,Super Mario Series,★★,,2,6180,2719,3461,[none],✗
+48,Boo,Primary,Super Mario Series,★,,3,4035,1715,2320,Can Be Enhanced at Lv. 99,✓
+49,King Boo,Primary,Luigi's Mansion Series,★★,,3,6612,3020,3338,Floaty Jumps,✗
+50,Bob-omb,Support,Super Mario Series,★★,,-1,Bob-omb Equipped,✗,✗,✗,
+51,Chain Chomp,Primary,Super Mario Series,★★,,0,7062,3898,2765,Weight ↑,✗
+52,Thwomp,Support,Super Mario Series,★★,,-2,Weapon Resist ↑,✗,✓,✗,
+53,Nipper Plant,Primary,Super Mario Series,★,,2,4309,2176,2133,Can Be Enhanced at Lv. 99,✗
+54,Petey Piranha,Primary,Super Mario Series,★★★,,2,9989,4862,3978,Giant,✗
+55,Boom Boom,Primary,Super Mario Series,★★,,1,6650,2660,3990,Can Be Enhanced at Lv. 99,✗
+56,Boom Boom & Pom Pom,Primary,Super Mario Series,★★★,,1,9271,3877,4552,Hyper Smash Attacks,✗
+57,Tatanga,Primary,Super Mario Land Series,★★,,2,6879,3405,3474,[none],✗
+58,Hothead,Support,Super Mario Series,★,,-2,Hothead Equipped,✗,✗,✗,
+59,Chargin' Chuck,Primary,Super Mario Series,★,,1,4536,1134,3402,[none],✗
+60,Wiggler,Support,Super Mario Series,★,,-1,Lip's Stick Equipped,✓,✗,✗,
+61,Kamek,Primary,Super Mario Series,★★,,1,6583,2702,3509,Magic Attack ↑,✗
+62,Mechakoopa,Support,Super Mario Series,★★,,-1,Lava-Floor Resist,✓,✗,✗,
+63,Dry Bowser,Primary,Super Mario Series,★★★★,,1,12137,4579,6455,Fire Attack ↑,✗
+64,Nabbit,Support,Super Mario Series,★★,,-1,Item Gravitation,✗,✓,✗,
+65,Big Urchin,Primary,Super Mario Series,★★,,1,7670,3618,3618,Electric Weakness,✗
+66,King Bob-omb,Primary,Super Mario Series,★★,,1,7248,3590,3248,Strong Throw,✗
+67,Shine Sprite,Support,Super Mario Series,★★★★,,-1,Special-Move Power ↑,✓,✗,✗,
+68,F.L.U.D.D.,Support,Super Mario Series,★★,,-2,✗,✓[1],✗,✗,
+69,Piantas,Support,Super Mario Series,★,,-1,✓,✗,✓,✗,
+70,Shadow Mario,Primary,Super Mario Series,★★★,,3,8007,4444,3563,[none],✗
+71,Luma,Support,Super Mario Series,★★,,-1,Super Launch Star Equipped,✓,✗,✗,
+72,Hungry Luma,Support,Super Mario Series,★,,-1,✓,✗,✗,✗,
+73,Honey Queen,Master,Super Mario Series,,✗,0,✗,✗,✗,,
+74,Lubba,Support,Super Mario Series,★★,,-2,Irreversible Controls,✗,✗,✗,
+75,Starship Mario,Support,Super Mario Series,★★,,-1,✓,✗,✗,✗,
+76,Sprixie Princesses,Support,Super Mario Series,★★,,-1,✗,✗,✗,✗,
+77,Plessie,Support,Super Mario Series,★,,-1,✓,✗,✗,✗,
+78,Cappy,Support,Super Mario Series,★★,,-1,✓,✗,✗,✗,
+79,Pauline,Support,Super Mario Series,★★★★,,-2,✓,✗,✗,✗,
+80,The Odyssey,Support,Super Mario Series,★★,,-1,✓,✗,✗,✗,
+81,Goo-Goo Buggy,Primary,Mario Kart Series,★★,,2,6928,3631,3031,Weight ↓,✗
+82,Barrel Train,Support,Mario Kart Series,★★,,-1,Dash Attack ↑,✓,✗,✗,
+83,Bloom Coach,Support,Mario Kart Series,★,,-1,✗,✓[4],✗,✗,
+84,Turbo Yoshi,Support,Mario Kart Series,★★,,-1,✗,✓[4],✗,✗,
+85,B Dasher,Support,Mario Kart Series,★★★,,-1,✓,✗,✗,✗,
+86,Standard Kart,Support,Mario Kart Series,★,,-1,✓,✗,✗,✗,
+87,Standard Bike,Support,Mario Kart Series,★,,-1,✓,✗,✗,✗,
+88,Cheep Charger,Primary,Mario Kart Series,★,,1,4951,2190,2571,Speed ↑,✗
+89,Mach 8,Support,Mario Kart Series,★★,,-2,Screen-Flip Immunity,✗,✗,✗,
+90,Biddybuggy,Primary,Mario Kart Series,★★,,1,8385,3548,4515,Weight ↓,✗
+91,Badwagon,Primary,Mario Kart Series,★★★,,2,7904,3534,4066,Speed ↑,✗
+92,City Tripper,Support,Mario Kart Series,★★★,,-1,Undamaged Attack & Speed ↑,✗,✗,✗,
+93,Master Cycle,Primary,Mario Kart Series,★★★★,,2,10440,5471,4568,Speed ↑,✗
+94,Paper Mario,Primary,Paper Mario Series,★★★,,3,9724,5042,3962,Water Weakness,✗
+95,Paper Bowser,Primary,Paper Mario Series,★★★,,2,9005,5178,3827,Can Be Enhanced at Lv. 99,✗
+96,Paper Bowser (Paper Mario: Sticker Star),Primary,Paper Mario Series,★★★★,,2,11640,5768,4719,Mouthful of Curry,✗
+97,Kammy Koopa,Primary,Paper Mario Series,★,,1,5255,2231,2727,Magic Attack ↑,✗
+98,Vivian,Primary,Paper Mario Series,★★,,1,7926,3392,4230,Weight ↓,✗
+99,Shadow Queen,Primary,Paper Mario Series,★★★,,2,9359,5475,3884,[none],✗
+100,Mr. L,Primary,Paper Mario Series,★★,,2,7976,4210,3176,Water Weakness,✗
+101,Dimentio,Primary,Paper Mario Series,★★,,3,7449,3259,3904,Weight ↓,✗
+102,Huey,Support,Paper Mario Series,★,,-1,Water/Freezing Resist ↑,✗,✗,✗,
+103,Mallow,Support,Super Mario RPG: Legend of the Seven Stars,★★,,-1,✗,✗,✗,✗,
+104,Geno,Primary,Super Mario RPG: Legend of the Seven Stars,★★★★,,3,10000,5250,4750,[none],✗
+105,Prince Peasley,Primary,Mario & Luigi Series,★,,1,4503,2409,2094,[none],✗
+106,Fawful,Primary,Mario & Luigi Series,★★,,3,6138,3185,2606,Electric Attack ↑,✗
+107,Princess Shroob,Primary,Mario & Luigi Series,★★,,3,6349,3365,2984,[none],✗
+108,Starlow,Support,Mario & Luigi Series,★★,,-1,Undamaged Attack ↑,✓,✗,✗,
+109,Broque Monsieur,Primary,Mario & Luigi Series,★,,1,5019,1832,3187,[none],✗
+110,Dreambert,Primary,Mario & Luigi Series,★,,2,4535,2131,2404,[none],✗
+111,Antasma,Support,Mario & Luigi Series,★★,,-1,Death's Scythe Equipped,✗,✗,✗,
+112,Papercraft Mario,Primary,Mario & Luigi Series,★,,3,5187,3068,1920,Fire Weakness,✗
+113,Sidestepper,Support,Mario Bros. Series,★,,-1,Trade-Off Speed ↑,✓,✗,✗,
+114,Freezie,Support,Mario Bros. Series,★,,-1,✓,✗,✗,✗,
+115,Eggplant Man,Primary,Wrecking Crew Series,★,,1,4773,2172,2601,[none],✗
+116,Viruses,Support,Dr. Mario Series,★★,,-1,Poison Damage Reduced,✓,✗,✗,
+117,Flies & Hand,Support,Mario Paint Series,★★,,-1,✓,✓[3],✗,✗,
+118,Wanda,Support,Super Mario Series,★,,-1,✓,✗,✗,✗,
+119,Kid,Support,Mario Golf Series,★,,-1,✓,✗,✗,✗,
+120,Professor Elvin Gadd,Support,Luigi's Mansion Series,★★,,-2,✗,✗,✗,✗,
+121,Poltergust 5000,Support,Luigi's Mansion Series,★★,,-2,✓,✗,✗,✗,
+122,Polterpup,Support,Luigi's Mansion Series,★★,,-1,✓,✗,✗,✗,
+123,Perry,Support,Super Princess Peach,★,,-1,✓,✗,✗,✗,
+124,Waluigi (Super Mario Strikers),Primary,Super Mario Strikers Series,★★,,1,6479,3271,2959,Foot Attack ↑,✗
+125,Petey Piranha (Super Mario Strikers),Primary,Super Mario Strikers Series,★★,,1,6696,3214,3482,[none],✗
+126,Mini Mario,Primary,Mario vs. Donkey Kong Series,★★,,3,6336,3580,2756,Can Be Enhanced at Lv. 99,✗
+127,Mini Mario & Hammers,Primary,Mario vs. Donkey Kong Series,★★★,,3,8917,4789,3468,Hammer Duration ↑,✗
+128,MC Ballyhoo & Big Top,Support,Mario Party Series,★,,-1,Star Rod Equipped,✗,✗,✗,
+129,Rabbid Peach,Primary,Mario + Rabbids Kingdom Battle,★★,,1,6944,2882,3669,Jump ↑,✗
+130,Rabbid Mario,Primary,Mario + Rabbids Kingdom Battle,★★,,1,6590,2487,3730,Jump ↑,✗
+131,Rabbid Kong,Primary,Mario + Rabbids Kingdom Battle,★,,1,4534,3209,1069,Weight ↑,✗
+132,Mario (Mario Tennis Aces),Support,Mario Tennis Aces,★★★,,-1,Critical Hit ↑,✓,✗,✗,
+133,Luigi (Mario Tennis Aces),Support,Mario Tennis Aces,★★,,-1,✓,✗,✗,✗,
+137,Donkey Kong & Lady,Primary,Donkey Kong Series,★★★★,,3,10119,5967,3580,Strong Throw,✗
+138,Donkey Kong Jr.,Primary,Donkey Kong Series,★★★,,1,8132,4143,3529,Strong Throw,✗
+139,Stanley,Primary,Donkey Kong Series,★★,,2,6519,3064,3455,[none],✗
+140,Cranky Kong,Primary,Donkey Kong Series,★★★,,3,8798,4155,3992,Speed ↓,✗
+141,Funky Kong,Master,Donkey Kong Series,,✗,0,✗,✗,✗,,
+142,Candy Kong,Support,Donkey Kong Series,★★,,-1,Critical-Health Stats ↑,✓,✗,✗,
+143,Swanky Kong,Support,Donkey Kong Series,★,,-1,✓,✗,✗,✗,
+144,Wrinkly Kong,Support,Donkey Kong Series,★★,,-1,✓,✗,✗,✗,
+145,Dixie Kong,Primary,Donkey Kong Series,★★★,,3,7600,3876,3724,Can Be Enhanced at Lv. 99,✗
+146,Dixie Kong & Kiddy Kong,Primary,Donkey Kong Series,★★★★,,3,11167,5531,5004,Thrown Items ↑,✗
+147,Lanky Kong,Primary,Donkey Kong Series,★★,,3,6023,3102,2921,[none],✗
+148,Tiny Kong,Support,Donkey Kong Series,★★★,,-1,Easier Dodging,✓,✗,✗,
+149,Chunky Kong,Primary,Donkey Kong Series,★★,,2,6851,3768,3083,[none],✗
+150,Rambi,Primary,Donkey Kong Series,★★★,,1,8026,3087,4631,Speed ↑,✗
+151,Enguarde,Primary,Donkey Kong Series,★★,,1,8078,4306,3315,Electric Weakness,✗
+152,Squawks,Support,Donkey Kong Series,★★,,-2,Fog Immunity,✓,✗,✗,
+153,Expresso,Support,Donkey Kong Series,★,,-1,✓,✗,✗,✗,
+154,Winky,Support,Donkey Kong Series,★,,-1,✓,✗,✗,✗,
+155,Squitter,Support,Donkey Kong Series,★★,,-2,✓,✗,✗,✗,
+156,Rattly,Support,Donkey Kong Series,★★,,-1,✓,✗,✗,✗,
+157,Ellie,Support,Donkey Kong Series,★,,-1,✓,✗,✗,✗,
+158,Professor Chops,Support,Donkey Kong Series,★,,-1,✓,✗,✗,✗,
+159,Kritter,Primary,Donkey Kong Series,★,,1,4782,3156,1626,[none],✗
+160,Zinger,Primary,Donkey Kong Series,★,,0,6041,3836,2205,[none],✗
+161,Klaptrap,Primary,Donkey Kong Series,★★,,0,7742,4728,2717,Weight ↓,✗
+162,Kaptain K. Rool,Primary,Donkey Kong Series,★★★★,,2,10583,5609,4974,[none],✗
+163,Baron K. Roolenstein,Primary,Donkey Kong Series,★★★,,3,8826,4766,4060,[none],✗
+164,Blast-o-Matic,Support,Donkey Kong Series,★★★★,,-1,Giant Killer,✗,✗,✗,
+165,Tiki Tak Tribe,Primary,Donkey Kong Series,★,,3,4952,1571,3191,Fire Weakness,✗
+166,Lord Fredrik,Primary,Donkey Kong Series,★,,1,4801,2582,1948,Weight ↑,✗
+167,Kip,Primary,Donkey Kong: Barrel Blast,★,,1,4300,2049,2008,Jump ↑,✗
+168,Kalypso,Support,Donkey Kong: Barrel Blast,★,,-1,Rocket Belt Equipped,✓,✗,✗,
+169,Donkey Kong & Bongos,Support,Donkey Kong Jungle Beat,★★,,-1,✗,✓[1],✗,✗,
+170,Karate Kong,Primary,Donkey Kong Jungle Beat,★★★,,1,7970,4177,3487,Fist Attack ↑,✗
+171,Ninja Kong,Primary,Donkey Kong Jungle Beat,★,,1,5265,3159,2106,[none],✗
+178,Link (The Legend of Zelda),Primary,The Legend of Zelda Series,★★★★,,3,10459,4802,4707,Sword Attack ↑,✗
+179,Octorok,Primary,The Legend of Zelda Series,★,,1,5636,2737,2683,Fire Weakness,✗
+180,Moblin,Primary,The Legend of Zelda Series,★,,2,4296,2556,1740,[none],✗
+181,Tektite,Primary,The Legend of Zelda Series,★,,1,4317,1914,2159,Jump ↑,✗
+182,Like Like,Support,The Legend of Zelda Series,★★,,-2,Sticky-Floor Immunity,✗,✗,✗,
+183,Darknut,Primary,The Legend of Zelda Series,★★,,1,7536,2398,4453,Sword Attack ↑,✗
+184,Fairy Bottle,Support,The Legend of Zelda Series,★★,,-1,Fairy Bottle Equipped,✗,✗,✗,
+185,Agahnim,Primary,The Legend of Zelda Series,★★,,1,6896,2960,3546,Magic Attack ↑,✗
+186,Cucco,Support,The Legend of Zelda Series,★,,-1,Floaty Jumps,✗,✗,✗,
+187,Marin,Support,The Legend of Zelda Series,★★,,-2,✓,✗,✗,✗,
+188,Wind Fish,Support,The Legend of Zelda Series,★★★★,,-1,✓,✓[3],✗,✗,
+189,Young Zelda,Primary,The Legend of Zelda Series,★★,,2,6824,3514,3310,Can Be Enhanced at Lv. 99,✗
+190,Zelda (Ocarina of Time),Primary,The Legend of Zelda Series,★★★★,,2,12519,4154,7227,Assist Killer,✗
+191,Ganon,Primary,The Legend of Zelda Series,★★★,,2,9365,5301,3534,Weight ↑,✗
+192,Saria,Support,The Legend of Zelda Series,★★★,,-1,Easier Perfect Shield,✓,✗,✗,
+193,Impa (Ocarina of Time),Primary,The Legend of Zelda Series,★★★,,3,8442,4221,4221,[none],✗
+194,Kaepora Gaebora,Support,The Legend of Zelda Series,★★,,-2,Fog Immunity,✓,✗,✗,
+195,Malon,Support,The Legend of Zelda Series,★★,,-1,✓,✗,✗,✗,
+196,Epona,Support,The Legend of Zelda Series,★★★,,-1,✗,✗,✗,✗,
+197,Goron,Support,The Legend of Zelda Series,★,,-1,✓,✗,✗,✗,
+198,Darunia,Master,The Legend of Zelda Series,,✗,0,✗,✗,✗,,
+199,Zora,Support,The Legend of Zelda Series,★,,-1,Boomerang Equipped,✓,✗,✗,
+200,Ruto,Primary,The Legend of Zelda Series,★★★,,3,8563,3370,4559,Water Attack ↑,✗
+201,Great Fairy,Support,The Legend of Zelda Series,★★★,,-2,Critical-Health Healing,✓,✗,✗,
+202,Koume & Kotake,Primary,The Legend of Zelda Series,★★,,3,6355,3686,2669,Can Be Enhanced at Lv. 99,✗
+203,Twinrova,Primary,The Legend of Zelda Series,★★★,,3,8617,4350,3936,Magic Attack ↑,✗
+204,ReDead,Primary,The Legend of Zelda Series,★,,1,6577,2688,3636,Jump ↓,✗
+205,Skull Kid,Primary,The Legend of Zelda Series,★★,,2,6174,3735,2439,Can Be Enhanced at Lv. 99,✗
+206,Skull Kid & Majora's Mask,Primary,The Legend of Zelda Series,★★★★,,2,11471,3990,5985,Lifesteal,✗
+207,Deku Link,Primary,The Legend of Zelda Series,★★,,1,8335,4328,3687,Fire Weakness,✗
+208,Fierce Deity Link,Primary,The Legend of Zelda Series,★★★★,,1,11561,7252,3258,Sword Attack ↑,✗
+209,Majora's Mask,Support,The Legend of Zelda Series,★★★,,-1,Trade-Off Ability ↑,✗,✗,✗,
+210,Moon,Support,The Legend of Zelda Series,★★★,,-2,✗,✗,✗,✗,
+211,Tingle,Support,The Legend of Zelda Series,★★★,,-1,✗,✗,✗,✗,
+212,Happy Mask Salesman,Support,The Legend of Zelda Series,★★,,-1,✓,✗,✗,✗,
+213,Kafei,Support,The Legend of Zelda Series,★★,,-1,✓,✗,✗,✗,
+214,Postman,Support,The Legend of Zelda Series,★,,-1,✓,✗,✗,✗,
+215,Din,Support,The Legend of Zelda Series,★★,,-1,✓,✓[5],✗,✗,
+216,Nayru,Support,The Legend of Zelda Series,★★,,-1,✓,✗,✗,✗,
+217,Ricky,Support,The Legend of Zelda Series,★,,-1,✓,✗,✗,✗,
+218,Dimitri (The Legend of Zelda),Support,The Legend of Zelda Series,★,,-1,✓,✗,✗,✗,
+219,Moosh,Support,The Legend of Zelda Series,★,,-2,✓,✗,✗,✗,
+220,Ganondorf (Twilight Princess),Primary,The Legend of Zelda Series,★★★,,3,8416,5260,3156,Can Be Enhanced at Lv. 99,✗
+221,Beast Ganon,Primary,The Legend of Zelda Series,★★★★,,3,10876,6484,3974,Impact Run,✗
+222,Midna,Primary,The Legend of Zelda Series,★★★,,3,8040,3819,4221,Can Be Enhanced at Lv. 99,✓
+223,Wolf Link & Midna,Primary,The Legend of Zelda Series,★★★★,,3,11147,5258,5258,Dash Attack ↑,✗
+224,Zant,Primary,The Legend of Zelda Series,★★,,1,7357,3936,3421,[none],✗
+225,Agitha,Support,The Legend of Zelda Series,★,,-1,Lip's Stick Equipped,✗,✗,✓,
+226,King Bulblin & Lord Bullbo,Primary,The Legend of Zelda Series,★,,1,5549,3274,2275,[none],✗
+227,Fi,Support,The Legend of Zelda Series,★★★,,-1,Neutral Special ↑,✓,✓,✗,
+228,Ghirahim,Primary,The Legend of Zelda Series,★★★,,2,8114,3651,4463,[none],✗
+229,The Imprisoned,Primary,The Legend of Zelda Series,★★,,0,9353,5413,3248,Speed ↓,✗
+230,Demise,Primary,The Legend of Zelda Series,★★★,,1,9929,5560,4369,[none],✗
+231,Loftwing,Support,The Legend of Zelda Series,★,,-1,Landing Lag ↓,✗,✗,✗,
+232,Groose,Primary,The Legend of Zelda Series,★★,,3,6318,2432,3886,[none],✗
+233,Wall-Merged Link,Primary,The Legend of Zelda Series,★★,,3,5716,3172,2544,Can Be Enhanced at Lv. 99,✗
+234,Link (A Link Between Worlds),Primary,The Legend of Zelda Series,★★★,,3,8776,4347,3933,Weapon Attack ↑,✗
+235,Ravio,Support,The Legend of Zelda Series,★★,,-1,Killing Edge Equipped,✗,✗,✗,
+236,Hilda (The Legend of Zelda),Primary,The Legend of Zelda Series,★★★,,3,8400,4032,4368,[none],✗
+237,Yuga,Primary,The Legend of Zelda Series,★★★,,2,8933,4154,4779,[none],✗
+238,Zelda (Breath of the Wild),Support,The Legend of Zelda Series,★★★,,-2,Poison Immunity,✓,✗,✗,
+239,Mipha,Support,The Legend of Zelda Series,★★,,-1,✓,✗,✗,✗,
+240,Daruk,Primary,The Legend of Zelda Series,★★,,1,7283,3195,3676,Weight ↑,✓
+241,Revali,Support,The Legend of Zelda Series,★★,,-1,Shooting Attack ↑,✓,✗,✗,
+242,Urbosa,Primary,The Legend of Zelda Series,★★,,2,7029,4046,2586,Electric Attack ↑,✓
+243,Calamity Ganon,Primary,The Legend of Zelda Series,★★★★,,1,12330,6165,6165,[none],✗
+244,Bokoblin,Primary,The Legend of Zelda Series,★,,2,3777,2034,1598,Battering Items Power ↑,✓
+245,Guardian,Support,The Legend of Zelda Series,★★,,-2,Weapon Resist ↑,✓,✗,✗,
+246,Tetra,Primary,The Legend of Zelda Series,★★★,,2,8533,4181,4352,Can Be Enhanced at Lv. 99,✗
+247,Zelda (The Wind Waker),Primary,The Legend of Zelda Series,★★★★,,2,12440,4844,6165,Chance of Double Final Smash,✗
+248,King of Red Lions,Primary,The Legend of Zelda Series,★★,,3,6300,3654,2646,Can Be Enhanced at Lv. 99,✗
+249,King of Hyrule,Primary,The Legend of Zelda Series,★★★,,3,9082,4803,3930,Transformation Duration ↑,✗
+250,Aryll,Support,The Legend of Zelda Series,★★★,,-2,Critical-Health Stats ↑ ↑,✗,✗,✓,
+251,Medli,Support,The Legend of Zelda Series,★★★,,-2,✓,✗,✗,✗,
+252,Valoo,Support,The Legend of Zelda Series,★★,,-1,✓,✗,✗,✗,
+253,Beedle,Master,The Legend of Zelda Series,,✗,0,✗,✗,✗,,
+254,Fishman,Support,The Legend of Zelda Series,★,,-1,Water/Freezing Resist ↑,✓,✗,✗,
+255,Vaati,Primary,The Legend of Zelda Series,★★★,,2,9433,5188,4245,[none],✗
+256,Ezlo,Support,The Legend of Zelda Series,★★,,-1,Toss & Meteor,✗,✗,✗,
+257,Linebeck,Master,The Legend of Zelda Series,,✗,0,✗,✗,✗,,
+258,Phantom,Primary,The Legend of Zelda Series,★★,,2,6878,3164,3714,Can Be Enhanced at Lv. 99,✗
+259,Zelda (Spirit Tracks),Primary,The Legend of Zelda Series,★★★,,2,9068,3989,4408,Trade-Off Ability ↑,✗
+260,Alfonzo & Engineer Link,Support,The Legend of Zelda Series,★★,,-1,Dash Attack ↑,✓,✗,✗,
+261,Byrne,Primary,The Legend of Zelda Series,★,,1,5024,2788,2236,[none],✗
+262,Totem Link,Primary,The Legend of Zelda Series,★★,,3,6047,2842,3205,[none],✗
+263,Madame Couture,Support,The Legend of Zelda Series,★★,,-1,Physical Attack ↑,✗,✗,✗,
+269,Gravity Suit,Support,Metroid Series,★★,,-1,Lava-Floor Resist,✓,✗,✗,
+270,Fusion Suit,Primary,Metroid Series,★★★,,3,8123,3874,3648,Shooting Items Power ↑,✗
+271,Phazon Suit,Support,Metroid Prime Series,★★★,,-2,Poison Immunity,✗,✗,✗,
+272,Dark Suit,Primary,Metroid Prime Series,★★,,2,6837,3145,3692,Can Be Enhanced at Lv. 99,✗
+273,Light Suit,Primary,Metroid Prime Series,★★★★,,2,12103,4526,5999,Healing Shield,✗
+274,Young Samus,Primary,Metroid Series,★★,,2,5837,3243,2162,Shooting Items Power ↑,✗
+275,Geemer,Primary,Metroid Series,★,,1,5665,2697,2751,Jump ↓,✗
+276,Chozo Statue,Support,Metroid Series,★★,,-1,Shooting Attack ↑,✓,✗,✗,
+277,Metroid,Support,Metroid Series,★★★,,-2,✓,✗,✗,✗,
+278,Mother Brain,Primary,Metroid Series,★★★,,1,9497,5081,4416,Can Be Enhanced at Lv. 99,✗
+279,Mother Brain (2nd Form),Primary,Metroid Series,★★★★,,1,11863,5302,5197,Giant,✗
+280,Gunship,Support,Metroid Series,★★,,-2,Energy Shot Attack/Resistance ↑,✗,✗,✗,
+281,Queen Metroid,Primary,Metroid Series,★★★★,,3,10973,5645,4906,Jump ↓,✗
+282,Zebesian,Primary,Metroid Series,★★,,2,6257,3279,2738,Fist Attack ↑,✗
+283,Kraid,Master,Metroid Series,,✗,0,✗,✗,✗,,
+284,Phantoon,Support,Metroid Series,★★,,-2,Sticky-Floor Immunity,✗,✗,✗,
+285,X Parasite,Primary,Metroid Series,★,,2,4748,1709,3039,Can Be Enhanced at Lv. 99,✗
+286,Nightmare,Primary,Metroid Series,★★★,,2,9538,3857,4437,Lifesteal,✗
+287,Mecha Ridley,Primary,Metroid Series,★★,,3,6120,3176,2598,Initial Damage 30%,✗
+288,Adam Malkovich,Primary,Metroid Series,★,,2,4312,1897,2415,[none],✗
+289,Little Birdie,Support,Metroid Series,★★,,-1,Stats ↑ after Eating,✓,✗,✗,
+290,Diggernaut,Support,Metroid Series,★★,,-1,✓,✗,✗,✗,
+291,Omega Ridley,Primary,Metroid Prime Series,★★★★,,2,10652,5778,4271,Weight ↑,✗
+292,Parasite Queen,Support,Metroid Prime Series,★★,,-2,Screen-Flip Immunity,✓,✗,✗,
+293,Kanden,Support,Metroid Prime Series,★,,-1,✓,✗,✗,✗,
+294,Trace,Primary,Metroid Prime Series,★,,1,5286,2696,2590,[none],✗
+295,Gandrayda,Support,Metroid Prime Series,★,,-1,Electric Attack ↑,✗,✗,✗,
+296,Mech,Primary,Metroid Prime Series,★,,2,4244,2002,2002,Weight ↑,✗
+299,Baby Mario,Primary,Yoshi Series,★★★,,3,7214,4112,3102,Can Be Enhanced at Lv. 99,✗
+300,Baby Mario (Superstar Mario),Primary,Yoshi Series,★★★★,,3,11388,5190,4888,First-Strike Advantage,✗
+301,Baby Bowser,Primary,Yoshi Series,★★★★,,2,10562,4542,6020,[none],✗
+302,Stork,Support,Yoshi Series,★★★,,-2,Strong-Wind Immunity,✗,✗,✗,
+303,Toadies,Support,Yoshi Series,★★,,-1,✓,✗,✗,✗,
+304,Crazee Dayzee,Primary,Yoshi Series,★,,2,5219,2459,2560,Weight ↓,✗
+305,Tap-Tap,Primary,Yoshi Series,★,,1,4530,1645,2629,Weight ↑,✗
+306,Bandit,Support,Yoshi Series,★★,,-1,Item Gravitation,✗,✗,✗,
+307,Slugger & Green Glove,Support,Yoshi Series,★,,-1,✓,✗,✗,✗,
+308,Little Mouser,Support,Yoshi Series,★,,-1,✓,✗,✗,✗,
+309,Grim Leecher,Support,Yoshi Series,★,,-1,✓,✗,✗,✗,
+310,Roger the Potted Ghost,Support,Yoshi Series,★★,,-1,✗,✗,✗,✗,
+311,Burt the Bashful,Primary,Yoshi Series,★,,2,5159,1624,3153,Speed ↓,✗
+312,Raphael the Raven,Support,Yoshi Series,★★,,-1,Falling Immunity,✓,✗,✗,
+313,Super Happy Tree,Support,Yoshi Series,★★★★,,-2,✗,✗,✗,✗,
+314,Pak E. Derm,Support,Yoshi Series,★★,,-1,✗,✗,✗,✗,
+315,Blargg,Support,Yoshi Series,★★,,-2,✓,✗,✗,✗,
+316,Don Bongo,Primary,Yoshi Series,★★,,0,7379,3187,3522,Fire Attack ↑,✗
+317,Hongo,Support,Yoshi Series,★,,-1,Magic Resist ↑,✗,✗,✗,
+318,Spirit Who Loves Surprises,Support,Yoshi Series,★,,-1,✓,✗,✗,✗,
+319,Mega Eggdozer,Support,Yoshi Series,★★,,-1,✗,✓[1],✗,✗,
+320,Ukiki,Support,Yoshi Series,★,,-1,✓,✗,✗,✗,
+321,Yarn Yoshi,Primary,Yoshi Series,★★★,,3,8010,3928,3774,Weight ↓,✗
+322,Yarn Poochy,Primary,Yoshi Series,★★,,3,7494,3243,3963,Weight ↓,✓
+326,Warp Star,Support,Kirby Series,★★,,-1,Super Launch Star Equipped,✗,✗,✗,
+327,Star Rod,Support,Kirby Series,★★★,,-2,✓,✗,✗,✗,
+328,Ultra Sword,Support,Kirby Series,★★★,,-2,✗,✓[2],✗,✗,
+329,Robobot Armor,Support,Kirby Series,★★,,-1,✓,✓[2],✗,✗,
+330,Halberd,Support,Kirby Series,★★★★,,-2,✗,✓[4],✗,✗,
+331,Dragoon,Support,Kirby Series,★★★★,,-1,✓,✗,✓,✗,
+332,Rick,Support,Kirby Series,★★,,-1,✓,✗,✗,✗,
+333,Kine,Support,Kirby Series,★★,,-1,✓,✗,✗,✗,
+334,Coo,Support,Kirby Series,★★,,-1,✓,✗,✗,✗,
+335,Gooey,Primary,Kirby Series,★★,,3,6350,3048,3302,[none],✗
+336,Nago,Primary,Kirby Series,★,,2,4752,2495,2257,[none],✗
+337,Pitch,Support,Kirby Series,★,,-1,Unira Equipped,✗,✗,✗,
+338,ChuChu,Support,Kirby Series,★,,-1,✓,✗,✗,✗,
+339,Whispy Woods,Primary,Kirby Series,★★★,,1,9387,3565,5461,Fire Weakness,✗
+340,Kracko,Primary,Kirby Series,★★,,3,5852,3285,2236,Electric Attack ↑,✗
+341,Nightmare's Power Orb,Primary,Kirby Series,★★,,2,6879,4024,2855,Can Be Enhanced at Lv. 99,✗
+342,Nightmare Wizard,Primary,Kirby Series,★★★★,,2,12671,5950,5069,Jam FS Charge,✗
+343,Dark Matter,Primary,Kirby Series,★★★★,,3,10089,5398,4691,[none],✗
+344,Gryll,Primary,Kirby Series,★,,1,4792,2636,2156,[none],✗
+345,Dyna Blade,Primary,Kirby Series,★★★★,,2,11203,5813,4756,Jump ↑,✗
+346,Heavy Lobster,Primary,Kirby Series,★★,,1,6682,2940,3742,[none],✗
+347,Marx,Primary,Kirby Series,★★,,3,6355,4004,2351,Can Be Enhanced at Lv. 99,✗
+348,Marx (True Form),Primary,Kirby Series,★★★★,,3,10886,6333,4135,Magic Attack ↑,✗
+349,Moley,Support,Kirby Series,★,,-1,Drill Equipped,✓,✗,✗,
+350,Dark Mind,Support,Kirby Series,★★★,,-2,✓,✗,✗,✗,
+351,Daroach,Primary,Kirby Series,★★★,,3,8416,4839,3577,Can Be Enhanced at Lv. 99,✗
+352,Dark Daroach,Primary,Kirby Series,★★★★,,3,10897,5763,4715,Fire & Explosion Attack ↑,✗
+353,Masked Dedede,Primary,Kirby Series,★★★,,2,8550,4617,3933,[none],✗
+354,Galacta Knight,Primary,Kirby Series,★★★★,,0,13345,6673,5459,Sword Attack ↑,✗
+355,Magolor,Primary,Kirby Series,★★★,,3,8007,2802,5205,[none],✗
+356,Landia,Primary,Kirby Series,★★,,3,6162,3372,2442,Jump ↑,✗
+357,Queen Sectonia,Primary,Kirby Series,★★★,,2,8942,5276,3666,[none],✗
+358,Susie,Support,Kirby Series,★★,,-1,Beam Sword Equipped,✓,✗,✗,
+359,The Three Mage-Sisters,Support,Kirby Series,★★,,-1,✓,✗,✗,✗,
+360,Waddle Dee,Primary,Kirby Series,★★,,3,5722,3691,2031,Can Be Enhanced at Lv. 99,✓
+361,Bandana Waddle Dee,Primary,Kirby Series,★★★,,3,9663,5424,3692,Battering Items ↑,✗
+362,Waddle Doo,Primary,Kirby Series,★,,1,5019,2585,2434,[none],✗
+363,Bronto Burt,Support,Kirby Series,★,,-1,Floaty Jumps,✓,✗,✗,
+364,Poppy Bros. Jr.,Primary,Kirby Series,★,,1,4535,2721,1814,[none],✗
+365,Gordo,Primary,Kirby Series,★★,,0,7652,2295,5357,[none],✗
+366,Scarfy,Primary,Kirby Series,★,,1,4522,2781,1741,Can Be Enhanced at Lv. 99,✗
+367,Angry Scarfy,Primary,Kirby Series,★★,,1,8093,4082,3080,Unflinching Charged Smashes,✗
+368,Rocky,Support,Kirby Series,★,,-2,Instadrop,✗,✗,✗,
+369,Wheelie,Support,Kirby Series,★★,,-1,✗,✓[4],✗,✗,
+370,Bomber,Support,Kirby Series,★★,,-1,✓,✗,✗,✗,
+371,Bugzzy,Support,Kirby Series,★★,,-1,✓,✗,✗,✗,
+372,Bonkers,Primary,Kirby Series,★★★,,1,8163,4898,3265,[none],✗
+373,Mr. Frosty,Support,Kirby Series,★,,-1,Freezie Equipped,✓,✗,✗,
+374,Meta-Knights,Primary,Kirby Series,★★★,,3,7423,3543,3206,Sword Attack ↑,✗
+375,Mr. Shine & Mr. Bright,Primary,Kirby Series,★★,,3,6050,3135,2365,Fire Attack ↑,✗
+376,Plasma Wisp,Support,Kirby Series,★,,-2,Hothead Equipped,✗,✗,✗,
+377,Tac,Support,Kirby Series,★★,,-1,✓,✗,✗,✗,
+378,Chef Kawasaki,Support,Kirby Series,★★★,,-2,✓,✗,✗,✗,
+379,Knuckle Joe,Primary,Kirby Series,★★★,,1,8472,4766,3381,Fist Attack ↑,✗
+380,Prince Fluff,Primary,Kirby's Epic Yarn,★,,1,6557,2585,3720,Weight ↓,✗
+381,Elline,Support,Kirby Series,★★,,-1,Fairy Bottle Equipped,✓,✓,✗,
+385,Slippy Toad,Support,Star Fox Series,★★★,,-1,Made of Metal,✓,✓,✗,
+386,Peppy Hare,Master,Star Fox Series,,✗,0,✗,✗,✗,,
+387,Krystal,Primary,Star Fox Series,★★★★,,2,10662,4778,5281,Magic Attack ↑,✗
+388,ROB 64,Support,Star Fox Series,★★,,-1,Shooting Items ↑,✓,✗,✗,
+389,James McCloud,Primary,Star Fox Series,★★★★,,3,10089,4641,5448,[none],✗
+390,Arwing,Support,Star Fox Series,★★★,,-2,Gravity-Change Immunity,✗,✗,✗,
+391,Great Fox,Support,Star Fox Series,★★★★,,-1,✗,✗,✗,✗,
+392,Landmaster,Support,Star Fox Series,★★,,-2,✓,✗,✗,✗,
+393,Walker,Support,Star Fox Series,★★,,-1,✗,✓[2],✗,✗,
+394,Gyrowing,Support,Star Fox Series,★,,-1,✓,✗,✗,✗,
+395,Leon Powalski,Primary,Star Fox Series,★★,,2,6532,3756,2776,[none],✗
+396,Pigma Dengar,Support,Star Fox Series,★★,,-1,Shooting Attack ↑,✓,✗,✗,
+397,Andrew Oikonny,Primary,Star Fox Series,★,,1,4749,2517,2232,[none],✗
+398,Panther Caroso,Primary,Star Fox Series,★,,1,5000,3275,1725,[none],✗
+399,Wolfen,Support,Star Fox Series,★★★,,-1,Shield Damage ↑,✓,✗,✗,
+400,Andross,Primary,Star Fox Series,★★,,2,7150,3861,3289,[none],✗
+401,Andross (Star Fox 64 3D),Primary,Star Fox Series,★★★,,2,8986,3954,5032,Can Be Enhanced at Lv. 99,✗
+402,Andross (True Form),Primary,Star Fox Series,★★★★,,2,11754,5101,5988,Critical-Health Stats ↑,✗
+403,Aparoid,Support,Star Fox Series,★★,,-2,Irreversible Controls,✓,✗,✗,
+404,General Pepper,Support,Star Fox Series,★★,,-1,✗,✗,✗,✗,
+405,Tricky,Primary,Star Fox Series,★,,1,4300,1785,2272,Weight ↑,✗
+406,Dash Bowman,Primary,Star Fox Series,★,,2,4065,2358,1707,[none],✗
+420,Venusaur,Primary,Pokémon Series,★★,,2,7293,3226,3787,Fire Weakness,✗
+421,Charmander,Primary,Pokémon Series,★,,1,6185,3150,2577,Water Weakness,✗
+422,Mega Charizard X,Primary,Pokémon Series,★★★,,1,9846,4923,4028,Fire Attack ↑,✗
+423,Blastoise,Primary,Pokémon Series,★★,,2,7829,3176,4210,Electric Weakness,✗
+424,Metapod,Support,Pokémon Series,★,,-1,Critical-Health Defense ↑,✗,✗,✗,
+425,Pidgey,Support,Pokémon Series,★,,-1,✓,✓[3],✗,✗,
+426,Arbok,Primary,Pokémon Series,★,,1,4792,2971,1821,[none],✗
+427,Alolan Raichu,Support,Pokémon Series,★★,,-1,Bury Immunity,✗,✗,✗,
+428,Sandshrew,Support,Pokémon Series,★,,-2,✓,✗,✗,✗,
+429,Clefairy,Primary,Pokémon Series,★,,2,4512,1985,2527,[none],✗
+430,Vulpix,Support,Pokémon Series,★,,-1,Fire Flower Equipped,✗,✗,✗,
+431,Alolan Vulpix,Support,Pokémon Series,★,,-1,✓,✗,✗,✗,
+432,Dugtrio,Support,Pokémon Series,★,,-1,✓,✗,✗,✗,
+433,Meowth,Support,Pokémon Series,★★,,-1,✓,✗,✗,✗,
+434,Psyduck,Support,Pokémon Series,★,,-1,✓,✗,✗,✗,
+435,Arcanine,Support,Pokémon Series,★★,,-2,✓,✗,✗,✗,
+436,Abra,Support,Pokémon Series,★,,-1,✓,✗,✗,✗,
+437,Machamp,Primary,Pokémon Series,★★,,3,6047,4324,1723,[none],✗
+438,Geodude,Primary,Pokémon Series,★,,1,5860,2143,3283,Water Weakness,✗
+439,Rapidash,Primary,Pokémon Series,★★,,1,6433,3526,2660,Speed ↑,✗
+440,Slowpoke,Master,Pokémon Series,,✗,0,✗,✗,✗,,
+441,Magneton,Primary,Pokémon Series,★,,3,3898,1876,1802,Electric Attack ↑,✗
+442,Farfetch'd,Support,Pokémon Series,★,,-1,Lip's Stick Equipped,✓,✗,✗,
+443,Gengar,Support,Pokémon Series,★★,,-1,✓,✗,✗,✗,
+444,Electrode,Support,Pokémon Series,★★,,-1,✓,✗,✗,✗,
+445,Alolan Exeggutor,Support,Pokémon Series,★★,,-1,✓,✗,✗,✗,
+446,Cubone,Primary,Pokémon Series,★,,1,6173,2601,3115,Water Weakness,✗
+447,Hitmonlee,Primary,Pokémon Series,★★,,1,6760,3640,2860,Foot Attack ↑,✗
+448,Weezing,Support,Pokémon Series,★,,-1,Fire & Explosion Attack ↑,✓,✗,✗,
+449,Chansey,Support,Pokémon Series,★★,,-1,✓,✗,✗,✗,
+450,Kangaskhan,Primary,Pokémon Series,★★,,2,6845,3833,3012,Can Be Enhanced at Lv. 99,✗
+451,Mega Kangaskhan,Primary,Pokémon Series,★★★,,2,10006,5003,3852,Chance of Double Final Smash,✗
+452,Goldeen,Support,Pokémon Series,★,,-1,Swimmer,✗,✗,✗,
+453,Staryu,Primary,Pokémon Series,★,,2,5049,2501,2263,Electric Weakness,✗
+454,Pinsir,Primary,Pokémon Series,★★,,2,6499,3802,2697,[none],✗
+455,Tauros,Primary,Pokémon Series,★★,,2,6577,3636,2688,Speed ↑,✗
+456,Gyarados,Support,Pokémon Series,★★,,-1,Air Attack ↑,✓[6],✗,✗,
+457,Lapras,Support,Pokémon Series,★★,,-2,✓,✗,✗,✗,
+458,Ditto,Support,Pokémon Series,★★,,-1,✓,✗,✗,✗,
+459,Eevee,Primary,Pokémon Series,★,,2,4050,2430,1620,[none],✗
+460,Porygon,Primary,Pokémon Series,★,,1,5000,2500,2500,[none],✗
+461,Snorlax,Support,Pokémon Series,★★,,-1,Strong-Wind Resist,✓,✗,✗,
+462,"Articuno, Zapdos, & Moltres",Primary,Pokémon Series,★★★★,,3,10019,5961,4058,[none],✗
+463,Dragonite,Primary,Pokémon Series,★★,,2,7192,3416,3776,[none],✗
+464,Mega Mewtwo Y,Primary,Pokémon Series,★★★,,1,10283,5516,3833,PSI Attack ↑,✗
+465,Mew,Support,Pokémon Series,★★★★,,-1,Special-Move Power ↑,✗,✗,✓,
+466,Chikorita,Primary,Pokémon Series,★,,2,4948,2117,2641,Fire Weakness,✗
+467,Togepi,Support,Pokémon Series,★★,,-1,Critical-Health Stats ↑,✗,✓,✗,
+468,Ampharos,Primary,Pokémon Series,★★,,2,6384,3493,2530,Electric Attack ↑,✗
+469,Bellossom,Support,Pokémon Series,★,,-1,Ramblin' Evil Mushroom Equipped,✗,✗,✗,
+470,Marill,Support,Pokémon Series,★,,-1,✓,✗,✗,✗,
+471,Sudowoodo,Support,Pokémon Series,★,,-1,✓,✗,✗,✗,
+472,Wooper,Support,Pokémon Series,★,,-1,✓,✗,✗,✗,
+473,Unown,Support,Pokémon Series,★,,-1,✓,✗,✗,✗,
+474,Wobbuffet,Support,Pokémon Series,★★,,-2,✓,✗,✗,✗,
+475,Steelix,Primary,Pokémon Series,★★,,1,7290,4127,2751,Weight ↑,✗
+476,Scizor,Primary,Pokémon Series,★★,,2,8007,4504,3195,Fire Weakness,✗
+477,Heracross,Primary,Pokémon Series,★★,,2,8008,2310,5390,Fire Weakness,✗
+478,Skarmory,Primary,Pokémon Series,★,,2,5870,1938,3600,Electric Weakness,✗
+479,Houndoom,Primary,Pokémon Series,★★,,1,7529,4723,2122,Fire Attack ↑,✗
+480,Smeargle,Primary,Pokémon Series,★,,3,4028,2014,2014,[none],✗
+481,Miltank,Support,Pokémon Series,★,,-2,Instadrop,✓,✗,✗,
+482,"Raikou, Entei, & Suicune",Primary,Pokémon Series,★★★,,1,9801,4665,4759,Speed ↑,✗
+483,Tyranitar,Primary,Pokémon Series,★★,,2,8373,3799,3954,Water Weakness,✗
+484,Lugia,Primary,Pokémon Series,★★★,,2,9540,4859,3975,Water Attack ↑,✗
+485,Ho-Oh,Support,Pokémon Series,★★★★,,-2,Additional Midair Jump,✓,✓,✗,
+486,Celebi,Support,Pokémon Series,★★★★,,-3,✓,✗,✗,✗,
+487,Blaziken,Primary,Pokémon Series,★★,,1,7161,4097,2789,Foot Attack ↑,✗
+488,Gardevoir,Support,Pokémon Series,★★,,-1,Perfect-Shield Reflect,✗,✗,✗,
+489,Shedinja,Support,Pokémon Series,★★,,-1,✓,✗,✗,✗,
+490,Flygon,Primary,Pokémon Series,★★,,2,6872,3230,3642,[none],✗
+491,Milotic,Support,Pokémon Series,★★,,-1,Undamaged Attack ↑,✗,✗,✗,
+492,Absol,Primary,Pokémon Series,★,,1,5532,3347,2185,[none],✗
+493,Salamence,Primary,Pokémon Series,★★,,1,7585,4115,3041,Jump ↑,✗
+494,Metagross,Primary,Pokémon Series,★★,,1,7926,1801,5405,PSI Attack ↑,✗
+495,Latias & Latios,Support,Pokémon Series,★★★,,-2,Strong-Wind Immunity,✓,✗,✗,
+496,Kyogre,Primary,Pokémon Series,★★,,3,6658,1664,4994,Can Be Enhanced at Lv. 99,✗
+497,Primal Kyogre,Primary,Pokémon Series,★★★,,3,9489,4334,4790,Water/Freezing Resist ↑,✗
+498,Groudon,Primary,Pokémon Series,★★,,2,7164,4155,3009,Can Be Enhanced at Lv. 99,✗
+499,Primal Groudon,Primary,Pokémon Series,★★★,,2,10148,5367,4391,Fire/Explosion Resist ↑,✗
+500,Rayquaza,Primary,Pokémon Series,★★★,,3,8760,4959,3306,Jump ↑,✗
+501,Jirachi,Support,Pokémon Series,★★★★,,-2,Fast Final Smash Meter,✗,✓,✗,
+502,Deoxys (Normal Forme),Primary,Pokémon Series,★★★★,,0,12704,6641,4908,PSI Attack ↑,✗
+503,Piplup,Support,Pokémon Series,★,,-1,Fire/Explosion Resist ↑,✗,✗,✗,
+504,Garchomp,Primary,Pokémon Series,★★,,2,7207,4108,3099,[none],✗
+505,Mega Lucario,Primary,Pokémon Series,★★★,,3,8421,4966,2979,Initial Damage 30%,✗
+506,Abomasnow,Primary,Pokémon Series,★,,1,6596,3806,2537,Fire Weakness,✗
+507,Rotom,Support,Pokémon Series,★★,,-2,Energy Shot Attack/Resistance ↑,✓,✗,✗,
+508,"Uxie, Mesprit, & Azelf",Primary,Pokémon Series,★★★,,3,8273,4099,3422,PSI Attack ↑,✗
+509,Dialga,Primary,Pokémon Series,★★★,,3,8474,5042,3432,[none],✗
+510,Palkia,Primary,Pokémon Series,★★★,,3,8407,5002,3405,[none],✗
+511,Regigigas,Support,Pokémon Series,★★★,,-2,Slow Super Armor,✓,✗,✗,
+512,Giratina (Altered Forme),Primary,Pokémon Series,★★★,,3,8000,4360,3640,Can Be Enhanced at Lv. 99,✗
+513,Giratina (Origin Forme),Primary,Pokémon Series,★★★★,,3,11367,5736,4789,Shield Damage ↑,✗
+514,Cresselia,Primary,Pokémon Series,★★★,,3,7614,3312,4302,[none],✗
+515,Manaphy,Support,Pokémon Series,★★★★,,-2,Running Start,✗,✗,✓,
+516,Darkrai,Support,Pokémon Series,★★★,,-1,✓,✗,✗,✗,
+517,Shaymin (Land Forme),Primary,Pokémon Series,★★★,,3,8039,4261,3778,Can Be Enhanced at Lv. 99,✗
+518,Shaymin (Sky Forme),Primary,Pokémon Series,★★★★,,3,11146,5415,5100,Jump ↑,✗
+519,Arceus,Primary,Pokémon Series,★★★★,,3,10030,5015,5015,[none],✗
+520,Victini,Support,Pokémon Series,★★★★,,-1,Hyper Smash Attacks,✓,✗,✗,
+521,Oshawott,Primary,Pokémon Series,★,,1,6083,3530,2209,Electric Weakness,✗
+522,Zoroark,Primary,Pokémon Series,★★,,1,7048,4229,2819,[none],✗
+523,Chandelure,Support,Pokémon Series,★★,,-1,Lava-Floor Resist,✗,✗,✗,
+524,Hydreigon,Primary,Pokémon Series,★★,,3,5728,2291,3437,[none],✗
+525,"Cobalion, Terrakion, & Virizion",Primary,Pokémon Series,★★★,,3,8000,4680,3320,[none],✗
+526,Tornadus (Incarnate Forme),Support,Pokémon Series,★★,,-1,Item Gravitation,✗,✗,✗,
+527,Thundurus (Incarnate Forme),Support,Pokémon Series,★★,,-1,✓,✗,✗,✗,
+528,Reshiram,Primary,Pokémon Series,★★★,,2,8851,3621,4426,Fire Attack ↑,✗
+529,Zekrom,Primary,Pokémon Series,★★★,,2,8480,4400,3600,Electric Attack ↑,✗
+530,Landorus (Therian Forme),Primary,Pokémon Series,★★★,,2,8122,4142,3980,[none],✗
+531,Kyurem,Support,Pokémon Series,★★,,-1,Toss & Meteor,✗,✗,✗,
+532,Kyurem (Black Kyurem),Primary,Pokémon Series,★★★,,3,8432,4933,3499,[none],✗
+533,Kyurem (White Kyurem),Primary,Pokémon Series,★★★,,3,8466,3513,4953,[none],✗
+534,Keldeo (Ordinary Form),Primary,Pokémon Series,★★,,1,6683,3776,2907,Can Be Enhanced at Lv. 99,✗
+535,Keldeo (Resolute Form),Primary,Pokémon Series,★★★★,,1,12000,5727,5182,Hyper Smash Attacks,✗
+536,Meloetta (Aria Forme),Support,Pokémon Series,★★★,,-2,Autoheal,✗,✗,✗,
+537,Genesect,Primary,Pokémon Series,★★★,,3,7637,4315,3322,[none],✗
+538,Chespin,Primary,Pokémon Series,★,,1,5980,2501,3249,Fire Weakness,✗
+539,Aegislash,Support,Pokémon Series,★★,,-1,Killing Edge Equipped,✗,✗,✗,
+540,Inkay,Support,Pokémon Series,★★,,-1,✓,✗,✗,✗,
+541,Dedenne,Support,Pokémon Series,★,,-1,✓,✗,✗,✗,
+542,Xerneas,Primary,Pokémon Series,★★★,,3,8878,3507,5371,[none],✗
+543,Yveltal,Primary,Pokémon Series,★★★,,2,9359,5241,4118,[none],✗
+544,Zygarde (50% Forme),Primary,Pokémon Series,★,,2,4968,2981,1987,Can Be Enhanced at Lv. 99,✗
+545,Zygarde (Complete Forme),Primary,Pokémon Series,★★★★,,2,11850,5348,5139,Critical-Health Healing,✗
+546,Diancie,Primary,Pokémon Series,★★,,3,6000,1890,4110,Can Be Enhanced at Lv. 99,✗
+547,Mega Diancie,Primary,Pokémon Series,★★★★,,3,11871,4202,6304,Franklin Badge Equipped,✗
+548,Hoopa (Confined),Primary,Pokémon Series,★★,,3,5739,3300,2439,Can Be Enhanced at Lv. 99,✗
+549,Hoopa (Unbound),Primary,Pokémon Series,★★★,,3,9688,5164,3976,Toss & Meteor,✗
+550,Volcanion,Support,Pokémon Series,★★★,,-2,Lava-Floor Immunity,✓,✗,✗,
+551,Rowlet,Primary,Pokémon Series,★,,1,5659,2803,2639,Fire Weakness,✗
+552,Bewear,Primary,Pokémon Series,★★,,1,6676,3338,3338,[none],✗
+553,Pyukumuku,Support,Pokémon Series,★,,-1,Critical-Health Attack ↑,✗,✗,✗,
+554,Togedemaru,Primary,Pokémon Series,★,,1,4566,1335,2973,Electric Attack ↑,✗
+555,Mimikyu,Support,Pokémon Series,★★,,-1,Death's Scythe Equipped,✓,✗,✗,
+556,Tapu Koko,Primary,Pokémon Series,★★★,,1,8567,4324,3758,Electric Attack ↑,✗
+557,Solgaleo,Primary,Pokémon Series,★★★,,3,9155,2913,5410,Fire Attack ↑,✗
+558,Lunala,Primary,Pokémon Series,★★★,,3,8825,2647,6178,[none],✗
+559,Nihilego,Support,Pokémon Series,★★,,-2,Screen-Flip Immunity,✓[6],✗,✗,
+560,Necrozma,Support,Pokémon Series,★★★,,-2,✓,✗,✗,✗,
+561,Magearna,Support,Pokémon Series,★★★,,-2,✓,✓[3],✗,✗,
+562,Detective Pikachu,Support,Detective Pikachu,★★,,-2,✓,✗,✗,✗,
+565,Ninten,Primary,EarthBound Series,★★★★,,2,11098,5448,4641,PSI Attack ↑,✗
+566,Ana,Support,EarthBound Series,★★★,,-2,Franklin Badge Equipped,✓,✗,✗,
+567,Lloyd,Primary,EarthBound Series,★★★,,2,8555,3753,4318,Electric Attack ↑,✗
+568,Teddy,Primary,EarthBound Series,★★,,1,6675,4005,2670,[none],✗
+569,EVE,Primary,EarthBound Series,★★★,,1,8600,4214,4386,[none],✗
+570,Flying Man,Primary,EarthBound Series,★★★,,3,8379,4822,3083,Initial Damage 30%,✗
+571,Starman,Primary,EarthBound Series,★★,,2,6963,3260,3070,PSI Attack ↑,✗
+572,Paula,Primary,EarthBound Series,★★★★,,3,10511,3392,6164,PSI Attack ↑,✗
+573,Jeff,Support,EarthBound Series,★★★★,,-2,Jam FS Charge,✓,✗,✗,
+574,Poo,Primary,EarthBound Series,★★★,,2,9266,4633,3791,PSI Attack ↑,✗
+575,Buzz Buzz,Primary,EarthBound Series,★,,3,4096,2841,1024,Initial Damage 30%,✗
+576,Ness's Father,Support,EarthBound Series,★★★★,,-2,Running Start,✗,✗,✗,
+577,Mr. Saturn,Support,EarthBound Series,★★★,,-1,✗,✗,✗,✗,
+578,Dungeon Man,Support,EarthBound Series,★★,,-1,✓,✗,✗,✗,
+579,Ramblin' Evil Mushroom,Support,EarthBound Series,★,,-1,✓,✗,✗,✗,
+580,Master Belch,Primary,EarthBound Series,★★,,3,7076,3276,3276,Speed ↓,✗
+581,Flint,Primary,EarthBound Series,★★,,1,7356,4156,3200,[none],✗
+582,Hinawa,Support,EarthBound Series,★★★★,,-2,Critical Immunity,✓,✗,✗,
+583,Boney,Primary,EarthBound Series,★,,2,4053,2229,1824,[none],✗
+584,Duster,Primary,EarthBound Series,★,,1,5187,3068,1920,Foot Attack ↑,✗
+585,Kumatora,Primary,EarthBound Series,★★,,2,6638,3500,2535,PSI Attack ↑,✗
+586,Salsa,Primary,EarthBound Series,★,,1,5014,2331,2683,[none],✗
+587,Ultimate Chimera,Support,EarthBound Series,★★★,,-1,Critical Hit ↑,✗,✓,✗,
+588,Absolutely Safe Capsule,Primary,EarthBound Series,★★★★,,0,10000,0,10000,[none],✗
+589,Masked Man,Primary,EarthBound Series,★★★,,2,9303,5075,3383,Sword Attack ↑,✗
+590,Claus,Primary,EarthBound Series,★★★★,,3,10009,5505,4504,[none],✗
+592,Dr. Stewart,Master,F-Zero Series,✗,✓,0,✗,✗,,,
+593,Pico,Primary,F-Zero Series,★★,,1,6089,3308,2547,Speed ↑,✗
+594,Samurai Goroh,Primary,F-Zero Series,★★★★,,3,9888,6656,2852,Speed ↑,✗
+595,Jody Summer,Support,F-Zero Series,★★★,,-2,Gravity-Change Immunity,✓,✗,✗,
+596,Mighty Gazelle,Primary,F-Zero Series,★★,,1,6439,2167,4025,Speed ↑,✗
+597,Baba,Support,F-Zero Series,★,,-1,Trade-Off Speed ↑,✗,✗,✗,
+598,Octoman,Primary,F-Zero Series,★★,,2,6251,3156,2855,Speed ↑,✗
+599,Mr. EAD,Support,F-Zero Series,★★,,-1,Dash Attack ↑,✗,✗,✗,
+600,Bio Rex,Primary,F-Zero Series,★,,1,4937,3086,1662,Speed ↑,✗
+601,Blood Falcon,Primary,F-Zero Series,★★★,,2,8360,4060,3979,Speed ↑,✗
+602,Jack Levin,Primary,F-Zero Series,★★★,,3,7033,3077,3686,Speed ↑,✗
+603,Zoda,Primary,F-Zero Series,★★,,1,6445,3440,2758,Speed ↑,✗
+604,Black Shadow,Primary,F-Zero Series,★★★★,,2,10441,5522,4518,Speed ↑,✗
+605,The Skull,Support,F-Zero Series,★,,-1,PSI Attack ↑,✗,✗,✗,
+607,Condor,Support,Ice Climber Series,★★,,-1,Strong-Wind Resist,✓,✗,✗,
+608,Polar Bear,Support,Ice Climber Series,★★★,,-2,✗,✗,✗,✗,
+609,Eggplant,Support,Ice Climber Series,★,,-1,✗,✓[1],✗,✗,
+620,Caeda,Primary,Fire Emblem Series,★★★★,,3,10078,4041,5467,Jump ↑,✗
+621,Jagen,Primary,Fire Emblem Series,★★,,1,6709,2348,4361,[none],✗
+622,Draug,Primary,Fire Emblem Series,★,,1,5276,1742,3236,Weight ↑,✗
+623,Wrys,Support,Fire Emblem Series,★,,-1,Aura Resist ↑,✗,✗,✗,
+624,Bord & Cord & Barst,Primary,Fire Emblem Series,★,,3,3826,1913,1913,[none],✗
+625,Navarre,Support,Fire Emblem Series,★★,,-1,Killing Edge Equipped,✓,✗,✗,
+626,Merric,Support,Fire Emblem Series,★,,-1,✓,✗,✗,✗,
+627,Minerva,Primary,Fire Emblem Series,★★,,2,6223,2738,3485,[none],✗
+628,Linde,Support,Fire Emblem Series,★★,,-1,Bob-omb Equipped,✗,✗,✗,
+629,Pegasus Sisters,Primary,Fire Emblem Series,★★★,,3,7611,3806,3375,Jump ↑,✗
+630,Tiki,Primary,Fire Emblem Series,★★,,3,6337,3359,2978,Can Be Enhanced at Lv. 99,✓
+631,Tiki (Naga's Voice),Primary,Fire Emblem Series,★★★,,3,8594,4421,3843,Fire/Explosion Resist ↑,✗
+632,Nyna,Support,Fire Emblem Series,★★,,-1,Poison Damage Reduced,✓,✗,✗,
+633,Camus,Primary,Fire Emblem Series,★★★,,3,7668,4179,3489,Can Be Enhanced at Lv. 99,✗
+634,Sirius,Primary,Fire Emblem Series,★★★★,,3,11166,5794,4740,Weapon Attack ↑,✗
+635,Medeus,Support,Fire Emblem Series,★★,,-1,Lava-Floor Resist,✓,✗,✗,
+636,Gharnef,Support,Fire Emblem Series,★,,-1,✓,✗,✗,✗,
+637,Alm & Celica (Young),Primary,Fire Emblem Series,★,,3,3632,2270,1362,Can Be Enhanced at Lv. 99,✓
+638,Alm & Celica,Primary,Fire Emblem Series,★★★,,3,8744,4413,3836,Back Shield Equipped,✗
+639,Sigurd,Primary,Fire Emblem Series,★★,,3,6402,2095,3725,Sword Attack ↑,✗
+640,Deirdre,Support,Fire Emblem Series,★★,,-1,Trade-Off Attacks ↑,✗,✗,✗,
+641,Seliph,Primary,Fire Emblem Series,★★,,1,7163,3321,3191,Sword Attack ↑,✗
+642,Leif (Fire Emblem),Primary,Fire Emblem Series,★★★,,1,9395,4185,4356,Sword Attack ↑,✗
+643,Julius,Primary,Fire Emblem Series,★,,2,4211,2202,1627,Fire Attack ↑,✗
+644,Lilina,Primary,Fire Emblem Series,★★,,2,6287,2286,3430,Fire Attack ↑,✗
+645,Lyn,Primary,Fire Emblem Series,★★★,,2,9350,5423,3927,Can Be Enhanced at Lv. 99,✗
+646,Lyn (Blade Lord),Primary,Fire Emblem Series,★★★★,,2,12115,6005,4530,Critical Hit ↑ ↑,✗
+647,Eliwood,Primary,Fire Emblem Series,★★★,,2,8869,4233,3830,Fire Attack ↑,✗
+648,Hector (Fire Emblem),Support,Fire Emblem Series,★★★,,-2,Unflinching Charged Smashes,✗,✓,✗,
+649,Raven,Primary,Fire Emblem Series,★,,1,4720,2253,2038,Sword Attack ↑,✗
+650,Ninian,Support,Fire Emblem Series,★★,,-1,Trade-Off Defense ↑,✗,✗,✗,
+651,Karel,Support,Fire Emblem Series,★★,,-1,✓,✗,✗,✗,
+652,Nino,Support,Fire Emblem Series,★★,,-1,✓,✗,✗,✗,
+653,Eirika,Primary,Fire Emblem Series,★★★,,3,8901,3980,4579,Weight ↓,✗
+654,Ephraim,Primary,Fire Emblem Series,★★★,,2,9377,5861,3516,[none],✗
+655,L'Arachel,Support,Fire Emblem Series,★,,-1,Magic Resist ↑,✗,✗,✗,
+656,Lyon,Primary,Fire Emblem Series,★★,,1,7263,3803,3049,Magic Attack ↑,✗
+657,Titania,Primary,Fire Emblem Series,★,,2,4278,2567,1711,[none],✗
+658,Soren,Support,Fire Emblem Series,★,,-1,Magic Attack ↑,✓,✗,✗,
+659,Mist,Support,Fire Emblem Series,★★,,-2,✓,✗,✗,✗,
+660,Sothe,Support,Fire Emblem Series,★★,,-1,✓,✗,✗,✗,
+661,Elincia,Primary,Fire Emblem Series,★★,,2,6218,2083,4135,Can Be Enhanced at Lv. 99,✗
+662,Queen Elincia,Primary,Fire Emblem Series,★★★★,,2,12103,4526,5999,Additional Midair Jump,✗
+663,Ashnard,Support,Fire Emblem Series,★★,,-1,Toss & Meteor,✓,✗,✗,
+664,Zelgius,Primary,Fire Emblem Series,★★★,,2,8074,4239,3835,Can Be Enhanced at Lv. 99,✗
+665,Black Knight,Primary,Fire Emblem Series,★★★★,,2,12060,5820,4667,Armor Knight,✗
+666,Micaiah,Primary,Fire Emblem Series,★★★,,2,8538,4430,3625,Magic Attack ↑,✗
+667,Lissa,Support,Fire Emblem Series,★★,,-1,Fairy Bottle Equipped,✓,✗,✗,
+668,Lon'qu,Support,Fire Emblem Series,★★,,-1,✓,✗,✗,✗,
+669,Cordelia,Primary,Fire Emblem Series,★★,,1,7020,3264,3756,[none],✗
+670,Tharja,Primary,Fire Emblem Series,★★,,2,6047,3566,2139,Magic Attack ↑,✗
+671,Anna,Master,Fire Emblem Series,,✗,0,✗,✗,✗,,
+672,Gangrel,Primary,Fire Emblem Series,★★,,2,6697,3285,3033,Electric Attack ↑,✗
+673,Walhart,Support,Fire Emblem Series,★★★,,-2,Slow Super Armor,✓,✗,✗,
+674,Owain,Primary,Fire Emblem Series,★,,1,4558,2580,1720,Electric Attack ↑,✗
+675,Severa,Primary,Fire Emblem Series,★,,3,3803,2263,1540,[none],✗
+676,Azura,Support,Fire Emblem Series,★★★★,,-2,Weapon Attack & Move Speed ↑,✓,✗,✗,
+677,Jakob,Support,Fire Emblem Series,★★,,-1,✓,✗,✗,✗,
+678,Ryoma,Master,Fire Emblem Series,,✗,0,✗,✗,✗,,
+679,Hinoka,Primary,Fire Emblem Series,★★★,,2,8495,4649,3366,Jump ↑,✗
+680,Takumi,Primary,Fire Emblem Series,★★★,,2,8115,4585,3530,[none],✗
+681,Sakura (Fire Emblem),Support,Fire Emblem Series,★★★,,-2,Poison Immunity,✓,✗,✗,
+682,Xander,Primary,Fire Emblem Series,★★★★,,3,10532,4357,5218,Sword Attack ↑,✗
+683,Camilla,Primary,Fire Emblem Series,★★★,,1,9008,4639,4369,[none],✗
+684,Leo,Primary,Fire Emblem Series,★★★,,2,8086,4005,3624,Magic Attack ↑,✗
+685,Elise,Support,Fire Emblem Series,★★★,,-2,Autoheal,✓,✗,✗,
+686,Garon,Support,Fire Emblem Series,★★★,,-1,✓,✗,✗,✗,
+687,Tsubasa Oribe,Primary,Tokyo Mirage Sessions ♯FE,★,,3,3800,1520,2280,Can Be Enhanced at Lv. 99,✗
+688,Tsubasa Oribe (Carnage Form),Primary,Tokyo Mirage Sessions ♯FE,★★★,,3,8807,3822,4487,Jump ↑,✗
+690,Ball,Support,Game & Watch Series,★★,,-1,Thrown Items ↑,✓,✗,✗,
+691,Flagman,Support,Game & Watch Series,★★,,-1,✓,✗,✓,✗,
+692,Fire,Support,Game & Watch Series,★★★,,-2,✓,✓[1],✗,✗,
+693,Judge,Support,Game & Watch Series,★★★,,-1,✓,✗,✗,✗,
+694,Manhole,Support,Game & Watch Series,★★,,-1,✓,✓[1],✗,✗,
+695,Helmet,Support,Game & Watch Series,★,,-1,✗,✓[5],✗,✗,
+696,Lion,Primary,Game & Watch Series,★★,,1,7041,4084,2957,[none],✗
+697,Parachute,Support,Game & Watch Series,★★,,-1,Air Defense ↑,✗,✗,✗,
+698,Octopus,Primary,Game & Watch Series,★★★★,,3,10079,4374,5135,Strong Throw,✗
+699,Chef (Game & Watch),Support,Game & Watch Series,★★★,,-2,Stats ↑ ↑ after Eating,✗,✓,✗,
+700,Turtle Bridge,Support,Game & Watch Series,★,,-1,✓,✓[3],✗,✗,
+701,Fire Attack,Primary,Game & Watch Series,★,,1,5238,2000,2762,Fire Attack ↑,✗
+702,Oil Panic,Support,Game & Watch Series,★★,,-2,Sticky-Floor Immunity,✓,✗,✗,
+706,Pit (Original),Primary,Kid Icarus Series,★★★,,3,9281,4105,4819,Jump ↓,✗
+707,Centurion,Support,Kid Icarus Series,★,,-1,Staff Equipped,✓,✗,✗,
+708,Three Sacred Treasures,Primary,Kid Icarus Series,★★★,,3,8131,3877,3652,Shooting Items Power ↑,✗
+709,Daybreak,Support,Kid Icarus Series,★★,,-1,Shooting Items ↑,✗,✗,✓,
+710,Medusa,Primary,Kid Icarus Series,★★,,2,7185,2874,4311,Can Be Enhanced at Lv. 99,✗
+711,Medusa (Kid Icarus: Uprising),Primary,Kid Icarus Series,★★★★,,2,12462,6066,4963,Giant,✗
+712,Twinbellows,Support,Kid Icarus Series,★★,,-2,Mouthful of Curry,✓,✓,✗,
+713,Hewdraw,Primary,Kid Icarus Series,★★,,3,5830,2860,2640,Jump ↑,✗
+714,Pandora,Primary,Kid Icarus Series,★★,,2,6205,3661,2544,Can Be Enhanced at Lv. 99,✗
+715,Amazon Pandora,Primary,Kid Icarus Series,★★★,,2,10519,5552,4188,Easier Dodging,✗
+716,Thanatos,Primary,Kid Icarus Series,★★,,2,6872,3058,3814,[none],✗
+717,Hades,Primary,Kid Icarus Series,★★★,,2,8986,5392,3594,Can Be Enhanced at Lv. 99,✗
+718,Hades (Final Form),Primary,Kid Icarus Series,★★★★,,2,12274,7006,4574,Trade-Off Attacks ↑,✗
+719,Specknose,Primary,Kid Icarus Series,★,,2,4053,2006,2047,[none],✗
+720,Reaper & Reapette,Support,Kid Icarus Series,★★★,,-1,Side Special ↑,✓,✓,✗,
+721,Eggplant Wizard,Support,Kid Icarus Series,★★★,,-2,✗,✗,✗,✗,
+722,Pseudo-Palutena,Support,Kid Icarus Series,★,,-1,✓,✗,✗,✗,
+723,Viridi,Support,Kid Icarus Series,★★★★,,-1,✗,✗,✗,✗,
+724,Phosphora,Support,Kid Icarus Series,★★★,,-2,✗,✗,✗,✗,
+725,Lurchthorn,Primary,Kid Icarus Series,★,,1,4535,2041,2494,[none],✗
+726,Magnus,Primary,Kid Icarus Series,★★,,2,6970,3802,2535,Sword Attack ↑,✗
+727,Dyntos,Master,Kid Icarus Series,,✗,0,✗,✗,✗,,
+728,Mimicutie,Support,Kid Icarus Series,★,,-1,Foot Attack ↑,✓,✗,✗,
+731,Jimmy T,Primary,WarioWare Series,★★★,,2,8123,3818,4305,[none],✗
+732,Mona,Support,WarioWare Series,★★★,,-1,Down Special ↑,✗,✓,✗,
+733,9-Volt & 18-Volt,Support,WarioWare Series,★★★,,-2,✓,✗,✗,✗,
+734,Dribble & Spitz,Support,WarioWare Series,★★,,-1,✓,✗,✗,✗,
+735,Kat & Ana,Master,WarioWare Series,,✗,0,✗,✗,✗,,
+736,Dr. Crygor,Primary,WarioWare Series,★★,,2,6052,2855,2855,Electric Attack ↑,✗
+737,Orbulon,Support,WarioWare Series,★★,,-2,Irreversible Controls,✓,✗,✗,
+738,Wario-Man,Primary,WarioWare Series,★★★★,,3,10039,5321,4718,[none],✗
+739,Ashley,Support,WarioWare Series,★★★★,,-2,Fast Final Smash Meter,✓,✓,✗,
+740,Young Cricket,Support,WarioWare Series,★,,-1,✓,✗,✗,✗,
+741,5-Volt,Primary,WarioWare Series,★★,,3,5426,3419,2007,Can Be Enhanced at Lv. 99,✗
+742,5-Volt (Angry),Primary,WarioWare Series,★★★,,3,9040,5216,3477,Critical-Health Attack ↑,✗
+743,Pyoro,Support,WarioWare Series,★★,,-1,Mr. Saturn Equipped,✓,✗,✗,
+744,Fronks,Support,WarioWare Series,★,,-1,✓,✗,✗,✗,
+745,Captain Syrup,Primary,Wario Land Series,★★,,3,5738,3156,2582,[none],✗
+746,Princess Shokora,Support,Wario Land Series,★,,-1,Super Leaf Equipped,✗,✗,✗,
+747,Count Cannoli,Primary,Wario Land Series,★,,2,4264,2434,1589,Magic Attack ↑,✗
+748,Shake King,Primary,Wario Land Series,★,,1,5022,2108,2630,Strong Throw,✗
+750,Liquid Snake,Primary,Metal Gear Solid Series,★★★★,,1,11087,5322,5765,[none],✗
+751,Gray Fox,Primary,Metal Gear Solid Series,★★★,,3,7606,3803,3803,[none],✗
+752,Hal Emmerich,Support,Metal Gear Solid Series,★★,,-1,Beam Sword Equipped,✓,✗,✗,
+753,Roy Campbell,Support,Metal Gear Solid Series,★★,,-2,✓,✗,✗,✗,
+754,Meryl Silverburgh,Primary,Metal Gear Solid Series,★,,2,4286,2143,2143,[none],✗
+755,Mei Ling,Support,Metal Gear Solid Series,★,,-1,Energy-Shot Resist ↑,✗,✗,✗,
+756,Solidus Snake,Primary,Metal Gear Solid Series,★★,,2,7192,3992,3200,[none],✗
+757,Rosemary,Support,Metal Gear Solid Series,★,,-1,Energy-Shot Attack ↑,✗,✗,✗,
+758,Naked Snake,Primary,Metal Gear Solid Series,★★★,,2,8567,4626,3941,Can Be Enhanced at Lv. 99,✗
+759,Big Boss,Primary,Metal Gear Solid Series,★★★★,,2,12727,6190,5380,Metal Killer,✗
+760,The Boss,Primary,Metal Gear Solid Series,★★★★,,3,10078,4944,4564,Strong Throw,✗
+761,EVA,Support,Metal Gear Solid Series,★★,,-1,Ray Gun Equipped,✗,✗,✗,
+762,Revolver Ocelot (Metal Gear Solid 3),Primary,Metal Gear Solid Series,★★,,2,6845,3765,3080,Can Be Enhanced at Lv. 99,✗
+763,Revolver Ocelot (Metal Gear Solid V),Primary,Metal Gear Solid Series,★★★,,2,9360,4769,4062,Shooting Attack ↑,✗
+764,Zero (Metal Gear Solid 3),Support,Metal Gear Solid Series,★★,,-2,Super Scope Equipped,✗,✗,✓,
+765,Raiden,Primary,Metal Gear Solid Series,★★★★,,2,10531,6424,4107,[none],✗
+766,Kazuhira Miller,Support,Metal Gear Solid Series,★★★,,-1,Trade-Off Ability ↑,✗,✗,✗,
+767,Paz Ortega Andrade,Support,Metal Gear Solid Series,★★,,-1,✓,✗,✗,✗,
+768,Strangelove,Support,Metal Gear Solid Series,★,,-1,✓,✗,✗,✗,
+769,Metal Gear REX,Primary,Metal Gear Solid Series,★★★,,3,8260,3557,4092,Speed ↓,✗
+770,Metal Gear RAY,Primary,Metal Gear Solid Series,★★,,3,5857,3592,1934,Weight ↑,✗
+771,Gekko,Support,Metal Gear Solid Series,★★,,-1,Jump ↑,✗,✗,✗,
+772,Metal Gear ZEKE,Primary,Metal Gear Solid Series,★,,1,5270,3557,1713,Can Be Enhanced at Lv. 99,✗
+773,Sahelanthropus,Primary,Metal Gear Solid Series,★★★,,1,9438,4208,3657,Metal and Giant,✗
+774,Cardboard Box,Support,Metal Gear Solid Series,★,,-1,Improved Escape,✓[6],✗,✗,
+776,Dr. Eggman,Primary,Sonic The Hedgehog Series,★★★★,,3,10118,5537,4009,Electric Attack ↑,✗
+777,Tails,Support,Sonic The Hedgehog Series,★★★,,-1,Up Special ↑,✓,✓,✗,
+778,Super Sonic,Primary,Sonic The Hedgehog Series,★★★★,,3,9927,5537,4009,Speed ↑,✗
+779,Amy,Support,Sonic The Hedgehog Series,★★★,,-1,Shield Damage ↑,✓,✗,✗,
+780,Metal Sonic,Primary,Sonic The Hedgehog Series,★★,,1,7465,3589,3589,Speed ↑,✗
+781,Knuckles,Primary,Sonic The Hedgehog Series,★★★,,2,8360,4341,3698,Fist Attack ↑,✗
+782,Chaotix,Primary,Sonic The Hedgehog Series,★,,3,4027,1772,2255,[none],✗
+783,Big the Cat,Primary,Sonic The Hedgehog Series,★,,2,4247,1723,2284,Weight ↑,✗
+784,Gamma,Primary,Sonic The Hedgehog Series,★,,1,4768,2265,2503,[none],✗
+785,Chaos,Primary,Sonic The Hedgehog Series,★★,,1,7033,2898,3614,Water Attack ↑,✗
+786,Chao,Primary,Sonic The Hedgehog Series,★,,2,4729,2648,2081,Can Be Enhanced at Lv. 99,✗
+787,Hero Chao,Primary,Sonic The Hedgehog Series,★★★,,2,11151,5091,4606,Fast Final Smash Meter,✗
+788,Shadow the Hedgehog,Primary,Sonic The Hedgehog Series,★★★,,2,8147,4970,3177,Can Be Enhanced at Lv. 99,✗
+789,Super Shadow,Primary,Sonic The Hedgehog Series,★★★★,,2,11954,5922,5147,Undamaged Attack & Speed ↑,✗
+790,Rouge the Bat,Support,Sonic The Hedgehog Series,★★,,-1,Air Attack ↑,✓,✗,✗,
+791,Cream & Cheese,Support,Sonic The Hedgehog Series,★★,,-1,✓,✗,✗,✗,
+792,Omega,Primary,Sonic The Hedgehog Series,★,,1,5270,2451,2819,[none],✗
+793,Blaze the Cat,Support,Sonic The Hedgehog Series,★★,,-2,Mouthful of Curry,✓,✗,✗,
+794,Jet the Hawk,Support,Sonic The Hedgehog Series,★★,,-1,✗,✗,✗,✗,
+795,Silver the Hedgehog,Support,Sonic The Hedgehog Series,★★,,-1,✓,✗,✗,✗,
+796,Sonic the Werehog,Support,Sonic The Hedgehog Series,★★,,-1,✓,✗,✗,✗,
+797,Infinite,Primary,Sonic The Hedgehog Series,★★,,2,7185,4347,2838,[none],✗
+800,Louie,Primary,Pikmin Series,★★★,,3,8055,4591,3464,[none],✗
+801,Charlie,Master,Pikmin Series,,✗,0,✗,✗,✗,,
+802,Brittany,Support,Pikmin Series,★★★,,-2,Gravity-Change Immunity,✓,✗,✗,
+803,Red Pikmin,Support,Pikmin Series,★★,,-1,✓,✗,✗,✗,
+804,Blue Pikmin,Support,Pikmin Series,★★,,-1,✓,✗,✗,✗,
+805,Yellow Pikmin,Support,Pikmin Series,★★,,-2,✓,✗,✗,✗,
+806,White Pikmin,Support,Pikmin Series,★★,,-1,✓,✓[3],✗,✗,
+807,Purple Pikmin,Primary,Pikmin Series,★★,,1,6569,3347,2851,Weight ↑,✗
+808,Winged Pikmin,Support,Pikmin Series,★,,-1,Floaty Jumps,✓,✗,✗,
+809,Rock Pikmin,Primary,Pikmin Series,★,,1,4566,861,3447,Weight ↑,✓
+810,Bulborb,Primary,Pikmin Series,★★,,2,6551,2489,4062,Can Be Enhanced at Lv. 99,✗
+811,Empress Bulblax,Primary,Pikmin Series,★★★★,,2,11982,4454,6150,Stats ↑ ↑ after Eating,✗
+812,Emperor Bulblax,Support,Pikmin Series,★★★,,-2,Ice-Floor Immunity,✓,✗,✗,
+813,Burrowing Snagret,Primary,Pikmin Series,★★★,,2,9288,4687,3913,Speed ↓,✗
+814,Plasm Wraith,Primary,Pikmin Series,★★★,,3,9666,4296,4654,Speed ↓,✗
+815,Fiery Blowhog,Primary,Pikmin Series,★,,1,4705,2717,1561,Fire Attack ↑,✗
+816,Smoky Progg,Support,Pikmin Series,★,,-1,Unira Equipped,✓,✗,✗,
+817,Swooping Snitchbug,Support,Pikmin Series,★,,-1,✓,✗,✗,✗,
+818,Iridescent Glint Beetle,Support,Pikmin Series,★★,,-2,✓,✗,✗,✗,
+819,Yellow Wollywog,Support,Pikmin Series,★★,,-1,✓,✗,✗,✗,
+820,Peckish Aristocrab,Primary,Pikmin Series,★★,,2,6689,2682,3629,Electric Weakness,✗
+821,Mockiwi,Primary,Pikmin Series,★,,2,4086,2043,2043,[none],✗
+823,Stack-Up,Support,R.O.B. Series,★★,,-1,Falling Immunity,✗,✗,✗,
+824,Gyromite,Support,R.O.B. Series,★★,,-1,✓,✗,✗,✗,
+828,Tom Nook,Primary,Animal Crossing Series,★★,,3,5727,1546,4181,Can Be Enhanced at Lv. 99,✓
+829,Tom Nook (Nookington's),Primary,Animal Crossing Series,★★★,,3,8011,2157,5546,Item Gravitation,✗
+830,Timmy & Tommy,Master,Animal Crossing Series,,✗,0,✗,✗,✗,,
+831,DJ K.K.,Primary,Animal Crossing Series,★★,,3,5431,2308,3123,Can Be Enhanced at Lv. 99,✓
+832,K.K. Slider,Primary,Animal Crossing Series,★★★,,3,9865,3903,4676,Running Start,✗
+833,Resetti,Primary,Animal Crossing Series,★★★,,2,9846,4876,4592,Jump ↓,✓
+834,Don,Primary,Animal Crossing Series,★★,,2,8372,3876,3876,Speed ↓,✗
+835,Rover,Support,Animal Crossing Series,★★★,,-2,Ice-Floor Immunity,✓,✗,✗,
+836,Redd,Support,Animal Crossing Series,★★,,-1,✓,✗,✗,✗,
+837,Gracie,Support,Animal Crossing Series,★★,,-1,✓,✗,✗,✗,
+838,Gulliver,Primary,Animal Crossing Series,★★,,1,6951,3279,3279,Jump ↑,✗
+839,Pete,Support,Animal Crossing Series,★★★,,-2,Strong-Wind Immunity,✗,✓,✗,
+840,Phyllis & Pelly,Support,Animal Crossing Series,★★,,-1,✓,✗,✗,✗,
+841,Copper & Booker,Master,Animal Crossing Series,,✗,0,✗,✗,✗,,
+842,Joan,Support,Animal Crossing Series,★★,,-1,Stats ↑ after Eating,✓,✗,✗,
+843,Katrina,Support,Animal Crossing Series,★★,,-2,✓,✗,✗,✗,
+844,Lloid,Primary,Animal Crossing Series,★,,2,5442,2318,2721,Speed ↓,✗
+845,Tortimer,Support,Animal Crossing Series,★★★,,-2,Critical-Health Stats ↑ ↑,✗,✓,✗,
+846,Kapp'n,Support,Animal Crossing Series,★★★,,-1,✓,✗,✗,✗,
+847,Kapp'n (Wild World),Support,Animal Crossing Series,★★,,-1,✓,✗,✗,✗,
+848,Able Sisters,Support,Animal Crossing Series,★★★,,-1,✓,✗,✗,✗,
+849,Blathers,Support,Animal Crossing Series,★★★,,-2,✓,✗,✗,✗,
+850,Celeste,Support,Animal Crossing Series,★★,,-1,✓,✗,✗,✗,
+851,Harriet,Support,Animal Crossing Series,★★,,-1,✓,✗,✗,✗,
+852,Brewster,Support,Animal Crossing Series,★★★,,-1,✓,✗,✗,✗,
+853,Lyle,Support,Animal Crossing Series,★,,-1,✓,✗,✗,✗,
+854,Kaitlin & Katie,Support,Animal Crossing Series,★★,,-2,✓,✗,✗,✗,
+855,Dr. Shrunk,Support,Animal Crossing Series,★★,,-1,✓,✗,✗,✗,
+856,Frillard,Support,Animal Crossing Series,★,,-1,✓,✗,✗,✗,
+857,Kicks,Support,Animal Crossing Series,★★,,-2,✓,✗,✗,✗,
+858,Zipper T. Bunny,Primary,Animal Crossing Series,★,,1,4793,2600,1922,Jump ↑,✗
+859,Serena,Support,Animal Crossing Series,★,,-1,Star Rod Equipped,✗,✗,✗,
+860,Cyrus & Reese,Support,Animal Crossing Series,★★★,,-3,✓,✗,✗,✗,
+861,Leif (Animal Crossing),Support,Animal Crossing Series,★★,,-1,✓,✗,✗,✗,
+862,Digby,Primary,Animal Crossing Series,★★,,3,6328,3225,2860,Battering Items Power ↑,✓
+863,Lottie,Primary,Animal Crossing Series,★,,1,4792,1941,2851,[none],✓
+865,Proto Man,Primary,Mega Man Series,★★★★,,3,10029,3711,6318,[none],✗
+866,Bass,Primary,Mega Man Series,★★★,,3,7652,4132,3520,[none],✗
+867,Dr. Light,Support,Mega Man Series,★★★,,-2,Zap-Floor Immunity,✓,✗,✗,
+868,Roll,Support,Mega Man Series,★★★,,-2,✓,✗,✗,✗,
+869,Rush,Support,Mega Man Series,★★★,,-1,✗,✗,✗,✗,
+870,Beat,Support,Mega Man Series,★★,,-1,✓,✓[1],✗,✗,
+871,Auto,Support,Mega Man Series,★★,,-2,✓,✗,✗,✗,
+872,Duo,Primary,Mega Man Series,★★,,1,7097,3241,3583,Fist Attack ↑,✗
+873,Dr. Wily,Support,Mega Man Series,★★★★,,-2,Jam FS Charge,✓,✗,✗,
+874,Wily Capsule,Primary,Mega Man Series,★★★,,3,8071,3228,4843,[none],✗
+875,Mettaur,Primary,Mega Man Series,★,,1,6282,1510,4531,Jump ↓,✗
+876,Cut Man,Primary,Mega Man Series,★★,,2,6885,4338,2547,[none],✗
+877,Guts Man,Primary,Mega Man Series,★★,,1,7006,3923,3083,[none],✗
+878,Ice Man,Support,Mega Man Series,★★,,-1,Lava-Floor Resist,✗,✗,✗,
+879,Bomb Man,Support,Mega Man Series,★★,,-1,✓,✗,✗,✗,
+880,Fire Man,Primary,Mega Man Series,★★,,2,7589,4076,2951,Water Weakness,✗
+881,Elec Man,Primary,Mega Man Series,★★,,2,7001,3666,2939,Electric Attack ↑,✗
+882,Yellow Devil,Primary,Mega Man Series,★★★,,1,11429,3704,6879,Speed ↓,✗
+883,Metal Man,Primary,Mega Man Series,★★,,2,6824,2388,4436,[none],✗
+884,Air Man,Support,Mega Man Series,★★,,-2,Fog Immunity,✗,✗,✗,
+885,Quick Man,Support,Mega Man Series,★★,,-1,✓,✗,✗,✗,
+886,Crash Man,Support,Mega Man Series,★★,,-1,✓,✗,✗,✗,
+887,Flash Man,Support,Mega Man Series,★★,,-2,✓,✗,✗,✗,
+888,Wood Man,Primary,Mega Man Series,★★,,2,7315,3165,3869,Fire Weakness,✗
+889,Hard Man,Support,Mega Man Series,★★,,-1,Weapon Attack ↑,✗,✗,✗,
+890,Top Man,Support,Mega Man Series,★,,-2,✓,✗,✗,✗,
+891,Snake Man,Primary,Mega Man Series,★,,1,5521,3175,2346,[none],✗
+892,Spark Man,Support,Mega Man Series,★★,,-2,Energy Shot Attack/Resistance ↑,✗,✗,✗,
+893,Shadow Man,Support,Mega Man Series,★★,,-1,✓,✗,✗,✗,
+894,Drill Man,Support,Mega Man Series,★,,-1,✗,✓[2],✗,✗,
+895,Dive Man,Support,Mega Man Series,★,,-2,✓,✗,✗,✗,
+896,Skull Man,Primary,Mega Man Series,★★,,2,6229,2367,3862,[none],✗
+897,Gravity Man,Master,Mega Man Series,,✗,0,✗,✗,✗,,
+898,Napalm Man,Primary,Mega Man Series,★,,1,5044,2749,2295,[none],✗
+899,Dark Man 4,Support,Mega Man Series,★,,-1,Rage Blaster Equipped,✗,✗,✗,
+900,Knight Man,Primary,Mega Man Series,★,,2,4949,2425,2524,[none],✗
+901,Wind Man,Support,Mega Man Series,★,,-2,Instadrop,✓,✗,✗,
+902,Slash Man,Primary,Mega Man Series,★,,1,5009,3031,1978,[none],✗
+903,Sword Man,Support,Mega Man Series,★,,-1,Fire Bar Equipped,✗,✗,✗,
+904,Galaxy Man,Support,Mega Man Series,★,,-1,✓,✗,✗,✗,
+905,X,Primary,Mega Man X Series,★★★,,1,8575,4459,4116,Can Be Enhanced at Lv. 99,✗
+906,Full Armor X,Primary,Mega Man X Series,★★★★,,1,8548,3918,3206,Super Armor,✗
+907,Zero (Zero Buster),Primary,Mega Man X Series,★★,,2,7149,4218,2931,Can Be Enhanced at Lv. 99,✗
+908,Zero (Z-Saber),Primary,Mega Man X Series,★★★★,,2,12026,6118,4340,Weapon Attack & Move Speed ↑,✗
+909,Axl,Support,Mega Man X Series,★★,,-1,Ray Gun Equipped,✓,✗,✗,
+910,Sigma,Primary,Mega Man X Series,★★★,,3,8869,5898,2971,[none],✗
+911,MegaMan Volnutt,Primary,Mega Man Legends Series,★★★,,3,8015,4208,3807,[none],✗
+912,Roll Caskett,Support,Mega Man Legends Series,★★,,-1,Shooting Attack ↑,✓,✗,✗,
+913,Tron Bonne,Primary,Mega Man Legends Series,★★,,3,6626,2816,3810,[none],✗
+914,MegaMan.EXE,Primary,Mega Man Battle Network Series,★★★★,,3,10039,5321,4718,[none],✗
+915,ProtoMan.EXE,Primary,Mega Man Battle Network Series,★★★,,2,8860,3907,4148,Sword Attack ↑,✗
+916,Geo Stelar & Omega-Xis,Primary,Mega Man Star Force Series,★★,,3,5404,2999,2405,Can Be Enhanced at Lv. 99,✗
+917,Star Force Mega Man,Primary,Mega Man Star Force Series,★★★,,3,9239,4663,4053,Shooting Items ↑,✗
+918,Mega Man Zero,Primary,Mega Man Zero Series,★★★,,2,9697,5334,3482,Sword Attack ↑,✗
+919,Model X,Primary,Mega Man ZX Series,★,,3,4229,2749,1480,Can Be Enhanced at Lv. 99,✗
+920,Model ZX,Primary,Mega Man ZX Series,★★,,3,6958,3680,3011,Transformation Duration ↑,✗
+923,Wii Balance Board,Master,Wii Fit Series,✗,✓,0,✗,✗,,,
+924,Pet,Primary,Wii Fit Series,★,,2,4061,1990,2071,[none],✗
+925,Jackknife,Support,Wii Fit Series,★,,-1,Foot Attack ↑,✗,✗,✗,
+926,Deep Breathing,Support,Wii Fit Series,★★★,,-1,✓,✗,✗,✗,
+927,Sun Salutation,Support,Wii Fit Series,★★★,,-2,✓,✗,✗,✗,
+928,Tree,Support,Wii Fit Series,★★★,,-2,✗,✗,✗,✗,
+929,Dancer,Support,Wii Fit Series,★,,-1,✓,✗,✗,✗,
+930,Warrior,Support,Wii Fit Series,★★,,-1,✗,✗,✗,✗,
+931,Arm & Leg Lift,Support,Wii Fit Series,★★,,-1,✓,✗,✗,✗,
+933,Giga Mac,Primary,Punch-Out!! Series,★★★★,,3,9898,5806,3712,Fist Attack ↑,✗
+934,Doc Louis,Master,Punch-Out!! Series,,✗,0,✗,✗,✗,,
+935,Glass Joe,Primary,Punch-Out!! Series,★,,2,4042,2346,1468,Initial Damage 30%,✗
+936,Bald Bull,Support,Punch-Out!! Series,★★,,-1,Trade-Off Defense ↑,✗,✗,✗,
+937,Mr. Sandman,Primary,Punch-Out!! Series,★★★,,2,7950,5046,2599,Fist Attack ↑,✗
+938,Bear Hugger,Primary,Punch-Out!! Series,★★,,2,6829,3162,3162,Speed ↓,✗
+939,Great Tiger,Primary,Punch-Out!! Series,★★,,2,5950,2775,2947,Fist Attack ↑,✗
+940,Super Macho Man,Primary,Punch-Out!! Series,★★★★,,3,9968,5224,4361,Fist Attack ↑,✗
+941,Von Kaiser,Primary,Punch-Out!! Series,★,,1,4721,2951,1589,Fist Attack ↑,✗
+942,Don Flamenco,Primary,Punch-Out!! Series,★★,,2,6956,3612,3077,Weight ↓,✗
+943,King Hippo,Support,Punch-Out!! Series,★★★,,-1,Shield Durability ↑,✓,✗,✗,
+944,Soda Popinski,Support,Punch-Out!! Series,★★★,,-1,✓,✗,✗,✗,
+945,Piston Hondo,Support,Punch-Out!! Series,★,,-1,✓,✗,✗,✗,
+947,Mother Fairy,Support,PAC-MAN Series,★★★,,-2,Critical-Health Stats ↑ ↑,✗,✓,✗,
+948,Ghosts,Primary,PAC-MAN Series,★★,,3,6017,2617,3400,[none],✗
+949,TURN-TO-BLUE,Support,PAC-MAN Series,★,,-1,Trade-Off Speed ↑,✗,✗,✗,
+950,Bonus Fruit,Support,PAC-MAN Series,★,,-1,✓,✗,✗,✗,
+952,Fiora,Support,Xenoblade Chronicles Series,★★★,,-1,Made of Metal,✓,✗,✗,
+953,Mecha-Fiora,Primary,Xenoblade Chronicles Series,★★★★,,3,10149,4404,5171,Jump ↑,✗
+954,Reyn,Primary,Xenoblade Chronicles Series,★★,,1,6688,1337,5351,[none],✗
+955,Sharla,Support,Xenoblade Chronicles Series,★★,,-1,Ray Gun Equipped,✗,✗,✗,
+956,Dunban,Primary,Xenoblade Chronicles Series,★★★,,2,8844,4422,3618,Sword Attack ↑,✗
+957,Melia,Primary,Xenoblade Chronicles Series,★★,,3,6144,3217,2580,Magic Attack ↑,✗
+958,Riki (Xenoblade Chronicles),Master,Xenoblade Chronicles Series,,✗,0,✗,✗,✗,,
+959,Mumkhar,Primary,Xenoblade Chronicles Series,★★,,1,7379,4575,2804,Can Be Enhanced at Lv. 99,✗
+960,Metal Face,Primary,Xenoblade Chronicles Series,★★★★,,1,12493,5882,4529,Metal and Giant,✗
+961,Elma,Primary,Xenoblade Chronicles Series,★★★,,2,8986,5257,3729,[none],✗
+962,Lin,Support,Xenoblade Chronicles Series,★,,-1,Energy-Shot Resist ↑,✗,✗,✗,
+963,Lao,Primary,Xenoblade Chronicles Series,★,,1,5024,2914,2110,[none],✗
+964,Tatsu,Support,Xenoblade Chronicles Series,★,,-1,Energy-Shot Attack ↑,✗,✗,✗,
+965,Formula,Support,Xenoblade Chronicles Series,★★,,-2,✗,✗,✗,✗,
+966,Rex,Primary,Xenoblade Chronicles Series,★★★,,3,8825,4192,4633,Can Be Enhanced at Lv. 99,✗
+967,Pyra,Support,Xenoblade Chronicles Series,★★★★,,-1,Assist Killer,✗,✗,✗,
+968,Mythra,Support,Xenoblade Chronicles Series,★★★★,,-2,✓,✗,✗,✗,
+969,Nia,Primary,Xenoblade Chronicles Series,★★★,,2,8231,4192,3430,Water Attack ↑,✗
+970,Tora,Primary,Xenoblade Chronicles Series,★★,,3,5410,2299,3111,[none],✗
+971,Poppi α,Support,Xenoblade Chronicles Series,★★,,-1,Shooting Attack ↑,✗,✓,✗,
+972,Mòrag,Primary,Xenoblade Chronicles Series,★,,1,5493,2747,2247,Fire Attack ↑,✗
+973,Zeke,Primary,Xenoblade Chronicles Series,★,,1,5044,3052,1992,[none],✗
+975,Wild Gunman,Primary,Wild Gunman,★★,,3,5699,4132,1567,[none],✗
+976,"Gangster, Lady, & Policeman",Support,Hogan's Alley,★,,-1,Rage Blaster Equipped,✓,✗,✗,
+979,E. Honda,Support,Street Fighter Series,★★,,-1,Strong Throw,✗,✓,✗,
+980,Chun-Li (Street Fighter Alpha),Primary,Street Fighter Series,★★,,3,5700,2508,3192,Can Be Enhanced at Lv. 99,✗
+981,Chun-Li,Primary,Street Fighter Series,★★★,,3,9240,4184,4533,Physical Attack ↑,✗
+982,Blanka,Primary,Street Fighter Series,★★,,1,6936,4254,2290,Electric Attack ↑,✗
+983,Zangief,Master,Street Fighter Series,,✗,0,✗,✗,✗,,
+984,Guile,Primary,Street Fighter Series,★★★★,,2,10419,2555,7464,Foot Attack ↑,✗
+985,Dhalsim,Support,Street Fighter Series,★★★,,-2,Lava-Floor Immunity,✗,✓,✗,
+986,Balrog,Support,Street Fighter Series,★★★,,-1,✓,✗,✗,✗,
+987,Vega,Primary,Street Fighter Series,★★★,,2,8431,3770,4337,Weight ↓,✗
+988,Sagat,Primary,Street Fighter Series,★★★,,2,8335,5210,2805,Fist Attack ↑,✗
+989,M. Bison,Primary,Street Fighter Series,★★★★,,3,10469,5187,4331,PSI Attack ↑,✗
+990,Cammy,Primary,Street Fighter Series,★★★,,3,7475,3342,3846,Foot Attack ↑,✗
+991,Fei Long,Support,Street Fighter Series,★,,-1,Fist Attack ↑,✓,✗,✗,
+992,Dee Jay,Primary,Street Fighter Series,★,,1,5020,3012,2008,[none],✗
+993,T. Hawk,Primary,Street Fighter Series,★,,1,5000,2650,2350,[none],✗
+994,Akuma,Primary,Street Fighter Series,★★★★,,0,13235,7941,5294,[none],✗
+995,Nash,Support,Street Fighter Series,★★,,-1,Death's Scythe Equipped,✓,✗,✗,
+996,Dan,Primary,Street Fighter Series,★,,3,2003,945,945,Initial Damage 30%,✗
+997,Sakura (Street Fighter),Primary,Street Fighter Series,★★★,,3,7264,3632,3632,[none],✗
+998,Gen,Primary,Street Fighter Series,★★,,2,5962,3497,2236,Fist Attack ↑,✗
+999,Karin,Primary,Street Fighter Series,★★,,2,7022,3147,3478,Strong Throw,✗
+1000,Cody,Primary,Street Fighter Series,★,,1,4566,2865,1443,Strong Throw,✗
+1001,Ibuki,Support,Street Fighter Series,★★,,-1,Move Speed ↑,✗,✓,✗,
+1002,Yun & Yang,Primary,Street Fighter Series,★★,,3,6306,3153,3153,[none],✗
+1003,Juri,Support,Street Fighter Series,★★,,-1,Poison Damage Reduced,✓,✗,✗,
+1008,Gomorrah,Primary,Bayonetta Series,★★,,0,8834,5831,3003,[none],✗
+1009,Madama Butterfly,Support,Bayonetta Series,★★★★,,-3,Poison Heals,✓,✓,✗,
+1010,Jeanne,Primary,Bayonetta Series,★★★,,2,8942,4829,4113,Can Be Enhanced at Lv. 99,✗
+1011,Cutie J,Primary,Bayonetta Series,★★★★,,2,12563,6166,5467,Easier Dodging,✗
+1012,Rodin,Primary,Bayonetta Series,★★★,,3,8039,4663,3376,Can Be Enhanced at Lv. 99,✗
+1013,"Rodin, the Infinite One",Primary,Bayonetta Series,★★★★,,3,10946,6262,4263,Critical-Health Attack ↑,✗
+1014,Luka,Support,Bayonetta Series,★★,,-1,Thrown Items ↑,✗,✗,✗,
+1015,Cereza,Support,Bayonetta Series,★,,-1,✓,✗,✗,✗,
+1016,Loki,Support,Bayonetta Series,★★★,,-2,✓,✗,✗,✗,
+1017,Balder,Primary,Bayonetta Series,★★,,2,7149,3789,3360,Can Be Enhanced at Lv. 99,✗
+1018,Father Balder,Primary,Bayonetta Series,★★★,,2,10487,4873,4408,Franklin Badge Equipped,✗
+1019,Masked Lumen,Primary,Bayonetta Series,★★,,2,6678,4095,2205,Magic Attack ↑,✗
+1020,Prophet,Primary,Bayonetta Series,★★,,2,6736,3082,3273,Magic Attack ↑,✗
+1021,Affinity,Primary,Bayonetta Series,★,,2,4535,2653,1882,[none],✗
+1022,Inspired,Primary,Bayonetta Series,★,,1,4777,2699,2078,[none],✗
+1023,Fortitudo,Primary,Bayonetta Series,★★,,3,6017,3911,2106,[none],✗
+1024,Alraune,Support,Bayonetta Series,★,,-1,Fire Flower Equipped,✗,✗,✗,
+1027,Inkling Squid,Support,Splatoon Series,★★★,,-1,Up Special ↑,✗,✓,✗,
+1028,Judd,Support,Splatoon Series,★★★★,,-3,✗,✗,✗,✗,
+1029,Li'l Judd,Support,Splatoon Series,★★★,,-2,✓,✓[3],✗,✗,
+1030,Squid Sisters,Support,Splatoon Series,★★★★,,-2,✓,✗,✗,✗,
+1031,Off the Hook,Support,Splatoon Series,★★★,,-1,✓,✗,✗,✗,
+1032,Sheldon,Master,Splatoon Series,,✗,0,✗,✗,✗,,
+1033,Annie,Support,Splatoon Series,★★,,-1,Undamaged Attack ↑,✓,✗,✗,
+1034,Jelonzo,Support,Splatoon Series,★,,-1,✓,✗,✗,✗,
+1035,Crusty Sean,Support,Splatoon Series,★★,,-1,✓,✗,✗,✗,
+1036,Spyke,Primary,Splatoon Series,★★,,3,6005,2822,3183,[none],✗
+1037,Flow,Support,Splatoon Series,★★,,-1,Back Shield Equipped,✗,✓,✗,
+1038,Jelfonzo,Support,Splatoon Series,★,,-1,✓,✗,✓,✗,
+1039,Bisk,Support,Splatoon Series,★,,-1,✓,✗,✗,✗,
+1040,Murch,Support,Splatoon Series,★★,,-2,✓,✗,✗,✗,
+1041,Cap'n Cuttlefish,Master,Splatoon Series,,✗,0,✗,✗,✗,,
+1042,Octoling,Primary,Splatoon Series,★★,,1,7415,4449,2966,[none],✗
+1043,DJ Octavio,Primary,Splatoon Series,★★,,3,6029,2803,3226,Can Be Enhanced at Lv. 99,✗
+1044,Octobot King,Primary,Splatoon Series,★★★,,3,9835,4144,4963,Made of Metal,✗
+1045,Zapfish,Support,Splatoon Series,★,,-1,Electric Attack ↑,✓,✗,✗,
+1046,Great Zapfish,Support,Splatoon Series,★★★,,-2,✓,✗,✗,✗,
+1047,Octoling Girl & Octoling Boy,Primary,Splatoon Series,★★★,,2,8524,4262,4262,[none],✓
+1048,Octoling Octopus,Support,Splatoon Series,★★,,-1,Ray Gun Equipped,✓,✗,✗,
+1049,Super Sea Snail,Support,Splatoon Series,★,,-1,✗,✓[1],✗,✗,
+1052,Trevor C. Belmont,Primary,Castlevania Series,★★★★,,3,10039,5923,4116,[none],✗
+1053,Maria Renard,Primary,Castlevania Series,★★,,2,7214,4112,3102,Can Be Enhanced at Lv. 99,✗
+1054,Maria Renard (Symphony of the Night),Primary,Castlevania Series,★★★,,2,11211,5362,4387,Additional Midair Jump,✗
+1055,Alucard,Primary,Castlevania Series,★★★★,,3,10458,5800,3708,Sword Attack ↑,✗
+1056,Reinhardt Schneider,Primary,Castlevania Series,★,,3,4237,2330,1907,[none],✗
+1057,Nathan Graves,Primary,Castlevania Series,★★,,1,7041,3732,3309,[none],✗
+1058,Hugh Baldwin,Primary,Castlevania Series,★,,1,5470,3158,1815,Sword Attack ↑,✗
+1059,Juste Belmont,Primary,Castlevania Series,★★,,2,6506,3741,2765,[none],✗
+1060,Yoko Belnades,Support,Castlevania Series,★★,,-1,Battering Items ↑,✗,✗,✓,
+1061,Leon Belmont,Primary,Castlevania Series,★★,,1,7393,4177,3216,[none],✗
+1062,Julius Belmont,Support,Castlevania Series,★★★,,-1,Side Special ↑,✗,✓,✗,
+1063,Hector (Castlevania),Support,Castlevania Series,★★,,-1,✓,✗,✗,✗,
+1064,Jonathan Morris,Primary,Castlevania Series,★★★,,2,8986,5032,3954,[none],✗
+1065,Charlotte Aulin,Primary,Castlevania Series,★★,,2,7015,3640,2978,Magic Attack ↑,✗
+1066,Shanoa,Primary,Castlevania Series,★★★,,2,8968,5112,3856,[none],✗
+1067,Gabriel Belmont,Primary,Castlevania Series,★★,,3,6300,3717,2583,[none],✗
+1068,Medusa Head,Support,Castlevania Series,★★,,-1,Air Defense ↑,✓,✗,✗,
+1069,Mummy,Primary,Castlevania Series,★★,,1,8640,3640,4360,Speed ↓,✗
+1070,The Creature & Flea Man,Support,Castlevania Series,★★,,-1,Poison Damage Reduced,✓,✗,✗,
+1071,Death,Support,Castlevania Series,★★★,,-2,✓,✗,✗,✗,
+1072,Carmilla,Support,Castlevania Series,★,,-1,✓,✗,✗,✗,
+1073,Werewolf,Support,Castlevania Series,★★,,-1,✓,✗,✗,✗,
+1074,Shaft,Support,Castlevania Series,★,,-1,✓,✗,✗,✗,
+1075,Dracula,Primary,Castlevania Series,★★★,,3,8800,4796,4004,Can Be Enhanced at Lv. 99,✗
+1076,Soma Cruz,Primary,Castlevania Series,★★★★,,3,12110,6275,4734,Giant Killer,✗
+1077,Dracula (2nd Form),Support,Castlevania Series,★★★,,-2,Unflinching Charged Smashes,✓,✗,✗,
+1078,Kid Dracula,Primary,Kid Dracula,★★★,,2,7699,3196,4068,Jump ↑,✗
+1079,Sebastian Tute,Support,Wii Music,★★★,,-2,Franklin Badge Equipped,✓,✗,✗,
+1080,Party Phil,Support,Wii Party Series,★★★,,-1,✓,✗,✗,✗,
+1081,Dark Emperor,Primary,StreetPass Mii Plaza Series,★★★★,,3,10589,6406,4183,[none],✗
+1082,Iris Archwell,Primary,StreetPass Mii Plaza Series,★★,,1,7000,2905,4095,[none],✗
+1083,Gold Bone,Primary,StreetPass Mii Plaza Series,★★,,2,6831,2391,4440,[none],✗
+1084,Coraline,Support,StreetPass Mii Plaza Series,★,,-1,Boomerang Equipped,✓,✗,✗,
+1085,Shinobu,Primary,StreetPass Mii Plaza Series,★,,1,4526,2942,1584,[none],✗
+1086,Crispin,Support,StreetPass Mii Plaza Series,★,,-1,Fire Bar Equipped,✗,✗,✗,
+1087,Nico Fire,Support,StreetPass Mii Plaza Series,★,,-1,✓,✗,✗,✗,
+1088,Plane,Support,Pilotwings Series,★★,,-1,✗,✓[4],✗,✗,
+1089,Monita,Support,Nintendo Land,★★,,-2,✗,✗,✗,✗,
+1093,Sandbag,Support,Super Smash Bros. Series,★,,-1,Critical-Health Defense ↑,✗,✗,✓,
+1094,Smash Ball,Support,Super Smash Bros. Series,★★★,,-2,✓,✗,✓,✗,
+1095,Master Hand,Primary,Super Smash Bros. Series,★★★,,3,8861,3810,5051,[none],✗
+1096,Crazy Hand,Primary,Super Smash Bros. Series,★★★,,3,8808,5021,3787,[none],✗
+1097,Giga Bowser,Primary,Super Smash Bros. Series,★★,,3,6700,3289,2802,Fire Attack ↑,✗
+1098,Galleom,Primary,Super Smash Bros. Series,★★,,3,6334,2893,3198,Fist Attack ↑,✗
+1099,Duon,Primary,Super Smash Bros. Series,★★,,2,6865,3707,3158,[none],✗
+1100,Tabuu,Primary,Super Smash Bros. Series,★★★★,,3,10522,5883,3683,PSI Attack ↑,✗
+1101,Master Giant,Primary,Super Smash Bros. Series,★★★,,2,10296,6197,3337,Speed ↓,✗
+1102,Master Beast,Primary,Super Smash Bros. Series,★★★,,1,9525,5841,3145,Weight ↑,✗
+1103,Master Edges,Primary,Super Smash Bros. Series,★★★,,1,9874,5566,3411,Sword Attack ↑,✗
+1104,Master Core,Primary,Super Smash Bros. Series,★★★★,,3,10140,5405,4161,Initial Damage 30%,✗
+1105,Galeem,Primary,Super Smash Bros. Series,★★★★,,0,13640,6200,6200,Bane of Darkness,✗
+1106,Dharkon,Primary,Super Smash Bros. Series,★★★★,,0,13640,6200,6200,Bane of Light,✗
+1107,Fighting Alloy Team,Support,Super Smash Bros. Series,★★,,-1,Ray Gun Equipped,✗,✗,✗,
+1108,Primid,Primary,Super Smash Bros. Series,★,,2,4058,2029,2029,[none],✗
+1109,Mite,Support,Super Smash Bros. Series,★,,-1,Lightweight,✓,✗,✗,
+1110,Bytans,Primary,Super Smash Bros. Series,★,,0,5400,2430,2970,[none],✗
+1111,Roturret,Primary,Super Smash Bros. Series,★,,2,4282,3019,1263,[none],✗
+1112,Shadow Bug,Support,Super Smash Bros. Series,★★,,-1,Trade-Off Attacks ↑,✗,✗,✗,
+1113,Subspace Bomb,Support,Super Smash Bros. Series,★★,,-1,✗,✓[2],✗,✗,
+1114,Ancient Minister,Primary,Super Smash Bros. Series,★★★,,2,8507,3658,4849,[none],✗
+1115,Sheriff,Support,Sheriff Series,★★★★,,-1,Assist Killer,✓[6],✓,✗,
+1116,Pitcher & Batter,Support,Baseball,★,,-1,✓,✗,✗,✗,
+1117,Tennis Player,Support,Tennis,★,,-1,✓,✗,✗,✗,
+1118,Tamagon,Primary,Devil World,★,,1,4513,2076,2437,[none],✗
+1119,Devil,Support,Devil World,★★,,-2,Screen-Flip Immunity,✓,✗,✗,
+1120,Urban Champion Fighter,Support,Urban Champion Series,★,,-1,✓,✗,✗,✗,
+1121,Bubbles,Support,Clu Clu Land Series,★,,-2,✓,✗,✗,✗,
+1122,Unira,Support,Clu Clu Land Series,★,,-1,✓,✗,✗,✗,
+1123,Excitebike,Support,Excitebike Series,★★,,-1,✓,✗,✗,✗,
+1124,Balloon Fighter,Support,Balloon Fight Series,★★,,-1,✓,✗,✗,✗,
+1125,Fish,Primary,Balloon Fight Series,★★,,0,7861,3337,4079,Electric Weakness,✗
+1126,Mach Rider,Primary,Mach Rider Series,★,,1,4454,2784,1499,Speed ↑,✗
+1127,Diskun,Support,Disk System,★★★,,-2,Zap-Floor Immunity,✓[6],✗,✗,
+1128,Takamaru,Primary,The Mysterious Murasame Castle,★★★,,2,8869,4636,3427,Sword Attack ↑,✗
+1129,Volleyball Player,Support,Volleyball,★,,-1,Stamina ↑,✗,✗,✗,
+1130,Donbe & Hikari,Primary,Famicom Mukashibanashi Series,★★,,3,6012,3006,3006,Can Be Enhanced at Lv. 99,✗
+1131,Donbe & Hikari (Shin Onigashima Kouhen),Primary,Famicom Mukashibanashi Series,★★★,,3,9505,4570,4570,Stamina ↑,✗
+1132,Hockey Players,Support,Ice Hockey,★,,-1,Freezie Equipped,✗,✗,✗,
+1133,MONSTER,Support,Famicom Grand Prix II: 3D Hot Rally Series,★,,-1,✓,✗,✗,✗,
+1134,Tank & Infantry,Support,Famicom Wars Series,★★,,-2,✓[8],✓[4],✗,✗,
+1135,Andy,Primary,Advance Wars Series,★★,,3,5744,2786,2958,[none],✗
+1136,Eagle,Primary,Advance Wars Series,★,,1,5034,2920,2114,[none],✗
+1137,Olaf,Primary,Advance Wars Series,★,,1,4768,1931,2837,[none],✗
+1138,Ayumi Tachibana,Support,Famicom Tantei Club Series,★,,-1,Improved Escape,✗,✗,✗,
+1139,Goku & Chao,Primary,Famicom Mukashibanashi Series,★,,2,4274,2009,2265,[none],✗
+1140,Sukapon,Primary,Joy Mech Fight,★★★★,,2,10630,5265,4764,Strong Throw,✗
+1141,Yakuman Player,Support,Yakuman,★,,-1,Critical-Health Attack ↑,✗,✗,✓,
+1142,Commander,Support,X,★,,-1,✓,✗,✗,✗,
+1143,Frog & Snake,Primary,Kaeru no Tame ni Kane wa Naru,★★,,3,6299,2614,3685,Can Be Enhanced at Lv. 99,✗
+1144,Prince of Sablé,Primary,Kaeru no Tame ni Kane wa Naru,★★★★,,3,10935,4679,5836,Transformation Duration ↑,✗
+1145,Prince Richard,Primary,Kaeru no Tame ni Kane wa Naru,★★★,,3,8416,4755,3661,[none],✗
+1146,Muddy Mole,Support,Mole Mania,★,,-1,Drill Equipped,✓,✗,✗,
+1147,Maruhige Shop Owner,Support,Trade & Battle: Card Hero Series,★★,,-1,✓,✗,✗,✗,
+1148,Satoru,Primary,Trade & Battle: Card Hero Series,★,,3,4216,2319,1897,[none],✗
+1149,Dr. Wright,Support,SimCity Series,★★★,,-3,Ore Club Equipped,✗,✗,✓,
+1150,ST Falcon,Primary,Battle Clash,★,,1,5280,1848,3432,[none],✗
+1151,F-Type,Support,Stunt Race FX,★,,-1,Undamaged Speed ↑,✗,✗,✗,
+1152,Tractor Trailer,Support,Stunt Race FX,★,,-1,✓,✗,✗,✗,
+1153,Lip,Support,Panel de Pon Series,★★★,,-1,✓,✗,✗,✗,
+1154,"Dion, Max, & Jack",Primary,Marvelous: Mouhitotsu ✗ Takarajima,★,,3,4417,1656,2761,[none],✗
+1155,Hakkun,Support,Sutte Hakkun,★,,-1,Transformation Duration ↑,✗,✗,✗,
+1156,Girl from Hajimari no Mori,Support,Hajimari no Mori,★,,-1,✓,✗,✗,✗,
+1157,Harry,Primary,Teleroboxer,★,,1,5162,2432,2532,Fist Attack ↑,✗
+1158,Ryota Hayami,Support,Wave Race Series,★,,-1,Swimmer,✓,✗,✗,
+1159,Akari Hayami,Support,1080° Series,★,,-1,✓,✗,✗,✗,
+1160,Ray Mk II,Primary,Custom Robo Series,★★,,3,5710,3426,2284,Can Be Enhanced at Lv. 99,✗
+1161,Ray Mk III,Primary,Custom Robo Series,★★★,,3,8594,4752,3512,Lightweight,✗
+1162,Flare,Primary,Custom Robo Series,★,,3,4712,2447,2084,Weight ↓,✗
+1163,Bayonette,Support,Custom Robo Series,★,,-2,Steel Diver Equipped,✗,✗,✗,
+1164,Saki Amamiya,Primary,Sin & Punishment Series,★★★,,2,8074,4037,4037,[none],✗
+1165,Isa Jo,Support,Sin & Punishment Series,★★,,-1,Beam Sword Equipped,✗,✗,✗,
+1166,Helirin,Support,Kuru Kuru Kururin Series,★,,-2,✗,✓[4],✗,✗,
+1167,Alessandro Inzaghi,Support,Napoleon,★,,-1,✓,✗,✗,✗,
+1168,Isaac,Primary,Golden Sun Series,★★★,,3,7622,4497,3125,Can Be Enhanced at Lv. 99,✗
+1169,Isaac (Dark Dawn),Primary,Golden Sun Series,★★★★,,3,11672,6362,4154,Energy Shot Attack/Resistance ↑,✗
+1170,Garet,Primary,Golden Sun Series,★,,1,5486,2968,2020,Fire Attack ↑,✗
+1171,Ivan,Support,Golden Sun Series,★,,-1,Magic Attack ↑,✗,✗,✗,
+1172,Mia,Primary,Golden Sun Series,★,,2,4353,1632,2399,Water Attack ↑,✗
+1173,Felix,Primary,Golden Sun Series,★★,,2,5878,2998,2880,[none],✗
+1174,Jenna,Support,Golden Sun Series,★★,,-1,Shooting Items ↑,✗,✗,✗,
+1175,Matthew,Primary,Golden Sun Series,★★,,2,6198,3626,2572,[none],✗
+1176,Magical Vacation Protagonists,Primary,Magical Vacation Series,★★,,2,7214,3679,3535,[none],✗
+1177,Putty,Support,Magical Vacation Series,★★,,-2,Weapon Resist ↑,✗,✗,✓,
+1178,Mokka,Primary,Magical Vacation Series,★★,,1,6923,2286,4246,Weight ↑,✗
+1179,DeMille,Primary,Tomato Adventure,★,,2,4521,2532,1989,[none],✗
+1180,Tomatrio,Support,Tomato Adventure,★,,-1,Star Rod Equipped,✗,✗,✗,
+1181,Starfy,Primary,The Legendary Starfy Series,★★★,,3,9281,4908,4016,Weight ↓,✗
+1182,Starly,Primary,The Legendary Starfy Series,★★,,3,7161,3202,3684,Weight ↓,✗
+1183,Moe,Primary,The Legendary Starfy Series,★,,1,4500,1350,3150,[none],✗
+1184,Old Man Lobber,Support,The Legendary Starfy Series,★★,,-1,Mr. Saturn Equipped,✓,✗,✗,
+1185,Mermaid,Support,The Legendary Starfy Series,★,,-1,✓,✗,✗,✗,
+1186,Mattel,Support,The Legendary Starfy Series,★,,-1,✓,✗,✗,✗,
+1187,Cupid,Support,Sennen Kazoku,★,,-1,✓,✗,✗,✗,
+1188,Li'l Blue,Support,✗✗✗ Puzzle Chalien,★,,-1,✓,✗,✗,✗,
+1189,Yama,Support,SimTower SP,★,,-1,✓,✗,✗,✗,
+1190,Jill & the Drill Dozer,Support,Drill Dozer,★★,,-1,✗,✗,✗,✗,
+1191,Pocket Football Player,Support,Calciobit Series,★★,,-1,✓,✗,✗,✗,
+1192,Karate Joe,Primary,Rhythm Heaven Series,★★★,,2,7942,3055,4582,Fist Attack ↑,✗
+1193,The Wandering Samurai,Primary,Rhythm Heaven Series,★★,,2,6205,4002,2203,Can Be Enhanced at Lv. 99,✗
+1194,Wandering Samurai (Rhythm Heaven Fever),Primary,Rhythm Heaven Series,★★★,,2,9537,5652,3179,Critical Hit ↑,✗
+1195,Sick Beats Doctor,Support,Rhythm Heaven Series,★,,-1,Critical-Health Defense ↑,✗,✗,✗,
+1196,The Chorus Kids,Primary,Rhythm Heaven Series,★★★,,3,7987,3571,4109,Jump ↓,✗
+1197,Munchy Monk,Primary,Rhythm Heaven Series,★,,1,4783,2559,2224,[none],✗
+1198,Reporter & Wrestler,Primary,Rhythm Heaven Series,★★,,2,6211,3323,2888,[none],✗
+1199,Baxter & Forthington,Support,Rhythm Heaven Series,★,,-1,Rocket Belt Equipped,✓,✗,✗,
+1200,Sumo Brothers,Primary,Rhythm Heaven Series,★,,2,4038,2191,1619,Weight ↑,✗
+1201,Pig,Support,Cubivore: Survival of the Fittest,★,,-1,Improved Escape,✗,✗,✓,
+1202,Alexandra Roivas,Primary,Eternal Darkness: Sanity's Requiem,★,,2,4530,2265,2265,[none],✗
+1203,Mappo,Primary,Giftpia,★,,1,4293,2025,2025,Strong Throw,✗
+1204,Sagi,Primary,Baten Kaitos Series,★,,3,3800,2166,1634,[none],✗
+1205,Milly,Primary,Baten Kaitos Series,★,,2,4278,2353,1925,[none],✗
+1206,Chibi-Robo,Primary,Chibi-Robo! Series,★★,,2,6174,3427,2747,Can Be Enhanced at Lv. 99,✓
+1207,Super Chibi-Robo,Primary,Chibi-Robo! Series,★★★,,2,9872,4890,4424,Thrown Items ↑,✗
+1208,Telly,Support,Chibi-Robo! Series,★★,,-2,Screen-Flip Immunity,✗,✗,✗,
+1209,Drake Redcrest,Primary,Chibi-Robo! Series,★,,2,5235,2593,2441,Weight ↓,✗
+1210,Chibi-Tot,Primary,Chibi-Robo! Series,★,,1,5654,2474,2963,Weight ↓,✗
+1211,Barbara the Bat,Primary,Jam with the Band Series,★★★,,3,8047,4587,3460,[none],✗
+1212,Ashley Robbins,Support,Trace Memory Series,★★,,-2,Fog Immunity,✓,✗,✗,
+1213,Hanenbow,Support,Electroplankton Series,★★,,-1,✗,✓[3],✗,✗,
+1214,Dr. Kawashima,Primary,Brain Age: Train Your Brain in Minutes a Day! Series,★★,,2,7163,3510,3653,Can Be Enhanced at Lv. 99,✗
+1215,Dr. Kawashima (Concentration Training),Primary,Brain Age: Train Your Brain in Minutes a Day! Series,★★★★,,2,11582,5125,5125,Unflinching Charged Smashes,✗
+1216,Dr. Lobe,Support,Big Brain Academy Series,★★,,-1,Mr. Saturn Equipped,✗,✗,✗,
+1217,Ouendan,Support,Osu! Tatakae! Ouendan Series,★★,,-1,✓,✗,✗,✗,
+1218,Ouendan Cheerleaders,Support,Osu! Tatakae! Ouendan Series,★★,,-1,✓,✗,✗,✗,
+1219,Elite Beat Agents,Support,Elite Beat Agents Series,★★,,-1,✓,✗,✗,✗,
+1220,Elite Beat Divas,Support,Elite Beat Agents Series,★★,,-1,✓,✗,✗,✗,
+1221,Satoru Amatsubo,Support,Project Hacker: Kakusei,★,,-1,✓,✗,✗,✗,
+1222,Warrior Mech Gauss,Primary,Chōsōjū Mecha MG,★,,1,5004,2852,2152,[none],✗
+1223,Kyle Hyde,Primary,Hotel Dusk: Room 215,★★,,2,6180,2565,3615,[none],✗
+1224,Kurikin,Primary,Kurikin Nano Island Story,★,,1,4407,1959,2122,Water Attack ↑,✗
+1225,Hsien,Support,Sujin Taisen: Number Battles Series,★,,-1,Aura Resist ↑,✗,✗,✗,
+1226,Magkid,Support,Slide Adventure MAGKID,★,,-1,✓,✗,✗,✗,
+1227,Aisya,Primary,ASH: Archaic Sealed Heat,★,,2,4950,2475,2475,[none],✗
+1228,Num Diddly,Support,Make 10: A Journey of Numbers,★,,-1,Transformation Duration ↑,✗,✗,✗,
+1229,Idea,Support,Soma Bringer,★,,-1,✓,✗,✗,✗,
+1230,Welt,Primary,Soma Bringer,★★,,3,5700,2736,2964,[none],✗
+1231,T-Rex,Primary,Fossil Fighters Series,★★,,0,7111,3992,2717,Weight ↑,✗
+1232,Nibbles,Primary,Fossil Fighters Series,★,,1,5544,4158,1386,[none],✗
+1233,Glory of Heracles Hero,Primary,Glory of Heracles Series,★★,,1,7055,4233,2822,[none],✗
+1234,Heracles,Primary,Glory of Heracles Series,★★,,1,6682,3608,3074,[none],✗
+1235,Chef (Personal Trainer: Cooking),Support,Personal Trainer: Cooking Series,★★,,-2,Mouthful of Curry,✗,✗,✗,
+1236,Shop Assistant,Support,Style Savvy Series,★★,,-1,✓,✗,✗,✗,
+1237,Vince,Support,Art Academy Series,★★,,-1,✓,✗,✗,✗,
+1238,Looksley,Support,Looksley's Line Up,★,,-1,✓,✗,✗,✗,
+1239,Prince Saruno,Support,Tsukutte Utau: Saru Band,★,,-1,✓,✗,✗,✗,
+1240,Mio & Mayu Amakura,Support,Fatal Frame Series,★★,,-1,✓,✗,✗,✗,
+1241,Yuri Kozukata,Support,Fatal Frame Series,★★★,,-1,✓,✗,✗,✗,
+1242,Nick,Primary,Captain Rainbow,★,,2,4065,2480,1585,Can Be Enhanced at Lv. 99,✗
+1243,Captain Rainbow,Primary,Captain Rainbow,★★★,,2,8989,4415,3540,First-Strike Advantage,✗
+1244,Raymond Bryce,Primary,Disaster: Day of Crisis,★,,3,4000,1460,2540,[none],✗
+1245,Beetle,Support,Excitebots: Trick Racing,★,,-1,Undamaged Speed ↑,✗,✗,✗,
+1246,Orville,Primary,Takt of Magic,★★,,3,5554,3144,2096,Magic Attack ↑,✗
+1247,Frey & Freya,Primary,Zangeki no Reginleiv,★★,,2,6985,3175,3175,Sword Attack ↑,✗
+1248,Ando Kensaku,Support,And-Kensaku,★,,-1,Electric Resist ↑,✗,✗,✗,
+1249,Zip,Support,FlingSmash,★,,-2,✓,✗,✗,✗,
+1250,Zael,Primary,The Last Story,★★,,1,7034,3869,3165,[none],✗
+1251,Calista,Primary,The Last Story,★★,,3,6300,2772,3528,[none],✗
+1252,Aeron,Primary,Pandora's Tower,★★,,2,7200,3924,3276,[none],✗
+1253,Elena,Support,Pandora's Tower,★★,,-1,Trade-Off Defense ↑,✓,✗,✗,
+1254,Toy Poodle,Support,Nintendogs Series,★★,,-1,✓,✗,✗,✗,
+1255,French Bulldog,Support,Nintendogs Series,★★,,-1,✓,✗,✗,✗,
+1256,Labrador Retriever,Support,Nintendogs Series,★★,,-1,✗,✓[3],✗,✗,
+1257,BlueShark,Support,Steel Diver Series,★,,-2,✗,✓[4],✗,✗,
+1258,Mallo,Primary,Pushmo,★★★,,1,8156,4117,3578,Weight ↑,✗
+1259,Sakura Samurai,Primary,Sakura Samurai: Art of the Sword,★★,,1,8360,4542,3497,Weight ↓,✗
+1260,Nikki,Support,Swapnote Series,★★★,,-1,Shield Durability ↑,✓,✗,✗,
+1261,Noise,Support,Kiki Trick,★,,-1,✓,✗,✗,✗,
+1262,Dillon,Primary,Dillon's Dead-Heat Breakers,★★★,,2,8393,4116,3955,Speed ↑,✗
+1263,Russ,Support,Dillon's Dead-Heat Breakers,★,,-1,Rocket Belt Equipped,✓,✗,✗,
+1264,Shovel Knight,Primary,Shovel Knight Series,★★★,,2,8933,3126,5807,[none],✓
+1265,Shield Knight,Support,Shovel Knight Series,★★,,-2,Weapon Resist ↑,✗,✗,✗,
+1266,Plague Knight,Support,Shovel Knight Series,★,,-1,✓,✗,✗,✗,
+1267,King Knight,Primary,Shovel Knight Series,★,,1,5255,1983,2975,Weight ↑,✓
+1268,Specter Knight,Primary,Shovel Knight Series,★★,,2,7206,4432,2774,[none],✓
+1269,Culdra,Support,Culdcept Series,★★★,,-2,Poison Immunity,✓,✗,✗,
+1270,Goligan,Support,Culdcept Series,★★,,-1,✗,✓[5],✗,✗,
+1271,Allen,Primary,Culdcept Series,★★,,3,6029,3075,2954,[none],✗
+1272,Tempo,Primary,HarmoKnight,★,,2,4274,2158,2116,[none],✗
+1273,Eddy,Support,Fluidity: Spin Cycle,★,,-1,Water & Ice Attack ↑,✓,✗,✗,
+1274,Kageshina Kurabe,Primary,Nintendoji,★,,3,4011,2627,1384,[none],✗
+1275,Inuji Darumeshi,Support,Darumeshi Sports Store,★,,-1,Beastball Equipped,✗,✗,✗,
+1276,Rusty Slugger,Support,Rusty's Real Deal Baseball,★,,-1,✓,✗,✗,✗,
+1277,Arcade Bunny,Support,Nintendo Badge Arcade,★★,,-1,✓,✗,✗,✗,
+1278,Qbby,Support,BOXBOY! Series,★★★,,-3,✓,✓[1],✗,✗,
+1279,Henry Fleming,Support,Code Name: S.T.E.A.M.,★,,-1,✓,✓[5],✗,✗,
+1280,Tethu,Primary,Ever Oasis,★★,,1,7006,3783,3223,[none],✗
+1281,Esna,Support,Ever Oasis,★★★,,-2,Lava-Floor Immunity,✓,✗,✗,
+1282,Musashi,Primary,Sushi Striker: The Way of Sushido,★,,2,4767,2860,1907,[none],✗
+1283,Wonder-Red,Primary,The Wonderful 101,★★,,1,7006,3573,3433,[none],✗
+1284,Wonder-Blue,Primary,The Wonderful 101,★,,1,5521,3285,2236,[none],✗
+1285,Rayman,Primary,Rayman Series,★★★,,3,7567,3391,3748,Jump ↑,✗
+1286,Clip & Snip,Support,"Snipperclips - Cut it out, together! Series",★★,,-1,Undamaged Attack ↑,✗,✗,✓,
+1287,Spring Man,Primary,ARMS,★★★,,3,8579,6187,2062,Fist Attack ↑,✗
+1288,Ribbon Girl,Primary,ARMS,★★,,2,5944,2458,3258,Fist Attack ↑,✗
+1289,Min Min,Primary,ARMS,★★★,,2,8558,4707,3851,[none],✗
+1290,Twintelle,Support,ARMS,★★,,-1,Air Defense ↑,✓,✗,✗,
+1291,Ninjara,Support,ARMS,★★,,-1,✓[7],✗,✗,✗,
+1292,Boss Galaga,Support,Galaga Series,★★,,-1,✗,✗,✗,✗,
+1293,Bomberman,Primary,Bomberman Series,★★★,,2,8107,5675,2432,[none],✗
+1294,Akira,Primary,Virtua Fighter Series,★★★★,,3,9918,5245,4292,Fist Attack ↑,✗
+1295,Rathalos,Support,MONSTER HUNTER Series,★★,,-1,Air Attack ↑,✓,✗,✗,
+1296,Shantae,Primary,Shantae Series,★★★,,3,8413,5080,2857,Magic Attack ↑,✗
+1297,Risky Boots,Support,Shantae Series,★★,,-1,Bob-omb Equipped,✓,✗,✗,
+1298,Partner Pikachu,Support,Pokémon Series,★★★,,-1,✓,✗,✗,✗,
+1299,Partner Eevee,Support,Pokémon Series,★★★,,-2,✓,✗,✗,✗,
+1300,Dice Block,Support,Super Mario Series,★,,-1,✓,✗,✗,✗,
+1301,River Survival,Support,Super Mario Series,★★,,-1,✓,✗,✗,✗,
+1302,Golden Dash Mushroom,Support,Super Mario Series,★★★,,-2,✓,✗,✗,✗,
+1306,Phantom Thieves of Hearts,Support,Persona Series,★★★★,,-1,Item Autograb,✗,✗,✗,
+1307,Igor,Support,Persona Series,★★★,,-2,✓[7],✗,✗,✗,
+1308,Caroline & Justine,Support,Persona Series,★★★,,-2,✓[7],✗,✗,✗,
+1309,Morgana,Primary,Persona Series,★★★,,3,9146,4490,3825,Sword Attack ↑,✗
+1310,Ryuji Sakamoto,Primary,Persona Series,★★,,1,7495,5153,2054,Battering Items Power ↑,✗
+1311,Ann Takamaki,Primary,Persona Series,★★,,2,7317,4191,2461,Fire Attack ↑,✗
+1312,Yusuke Kitagawa,Primary,Persona Series,★,,2,4988,1945,3043,[none],✗
+1313,Makoto Niijima,Support,Persona Series,★,,-1,Fist Attack ↑,✗,✗,✗,
+1314,Futaba Sakura,Support,Persona Series,★,,-1,✓[7],✗,✗,✗,
+1315,Haru Okumura,Primary,Persona Series,★,,3,4434,2505,1929,[none],✗
+1316,Goro Akechi,Support,Persona Series,★★,,-1,Item Gravitation,✗,✗,✗,
+1317,Toy-Con Robot,Primary,Nintendo Labo Series,★★★,,3,8647,5280,3035,Fist Attack ↑,✗
+1318,Toy-Con Car,Support,Nintendo Labo Series,★★,,-1,Dash Attack ↑,✗,✗,✗,
+1319,Professor Riggs & Plaise & Lerna,Support,Nintendo Labo Series,★,,-1,✓,✗,✗,✗,
+1320,Toy-Con VR Goggles,Support,Nintendo Labo Series,★★,,-2,✓,✗,✗,✗,
+1321,Peachette,Primary,Super Mario Series,★★★,,2,9402,4169,4701,Jump ↑,✗
+1322,Link (Link's Awakening),Primary,The Legend of Zelda Series,★★★,,3,9253,5355,3213,Water Weakness,✗
+1323,Owl,Support,The Legend of Zelda Series,★★,,-2,Screen-Flip Immunity,✗,✗,✗,
+1328,Hero's Comrades,Support,DRAGON QUEST Series,★★★★,,-2,Team Power Up,✗,✗,✗,
+1329,Cetacea,Support,DRAGON QUEST Series,★★★,,-2,✓[7],✗,✗,✗,
+1330,Slime (Dragon Quest),Primary,DRAGON QUEST Series,★,,2,4499,2272,2227,Can Be Enhanced at Lv. 99,✗
+1331,King Slime,Primary,DRAGON QUEST Series,★★★,,2,9701,4989,4250,Weight ↑ ↑,✗
+1332,Dracky,Support,DRAGON QUEST Series,★,,-1,Lightweight,✗,✗,✗,
+1333,Golem,Primary,DRAGON QUEST Series,★★,,0,8869,2838,6031,[none],✗
+1334,Great Sabrecub,Primary,DRAGON QUEST Series,★,,1,5543,3326,2217,Can Be Enhanced at Lv. 99,✗
+1335,Great Sabrecat,Primary,DRAGON QUEST Series,★★★,,1,10405,5939,3877,Physical Attack ↑,✗
+1336,Liquid Metal Slime,Support,DRAGON QUEST Series,★★,,-1,Move Speed ↑,✗,✗,✗,
+1338,Tooty,Support,Banjo-Kazooie Series,★★,,-1,Poison Damage Reduced,✗,✗,✗,
+1339,Bottles,Primary,Banjo-Kazooie Series,★★,,2,7150,2860,4290,[none],✗
+1340,Mumbo Jumbo,Primary,Banjo-Kazooie Series,★★★,,3,8744,4578,3671,Magic Attack ↑,✗
+1341,Jinjos,Primary,Banjo-Kazooie Series,★★,,2,6824,3617,3207,Can Be Enhanced at Lv. 99,✗
+1342,The Mighty Jinjonator,Primary,Banjo-Kazooie Series,★★★,,2,10441,6699,2541,Giant,✗
+1343,Jiggy,Support,Banjo-Kazooie Series,★,,-1,Lightweight,✗,✗,✗,
+1344,Gruntilda,Support,Banjo-Kazooie Series,★★★★,,-3,✓[7],✗,✗,✗,
+1345,Buzzbomb,Support,Banjo-Kazooie Series,★,,-1,✓[7],✗,✗,✗,
+1346,Tockles,Support,DRAGON QUEST Series,★★★,,-2,✓[7],✗,✗,✗,
+1347,Radiant Gleam,Primary,DAEMON X MACHINA,★★,,2,7051,3725,2927,Jump ↑,✗
+1348,Kloster (Grief),Support,DAEMON X MACHINA,★★★,,-2,First-Strike Advantage,✗,✗,✗,
+1349,Bullet Walker (Brigadier General),Primary,DAEMON X MACHINA,★★★,,3,8980,2536,5779,Shooting Items Power ↑,✗
+1350,High Line (Guns Empress),Support,DAEMON X MACHINA,★★,,-1,Move Speed ↑,✗,✗,✗,
+1351,I-Tetrimino,Primary,Tetris Series,★★★,,1,9978,7484,2494,[none],✗
+1352,T-Tetrimino,Support,Tetris Series,★★,,-2,Screen-Flip Immunity,✗,✗,✗,
+1353,S-Tetrimino & Z-Tetrimino,Primary,Tetris Series,★★,,2,7150,3575,3575,[none],✗
+1354,L-Tetrimino & J-Tetrimino,Support,Tetris Series,★★,,-2,Irreversible Controls,✗,✗,✗,
+1355,O-Tetrimino,Primary,Tetris Series,★,,0,6600,1650,4950,[none],✗
+1357,Andy Bogard,Support,FATAL FURY Series,★,,-1,Lightweight,✗,✗,✗,
+1358,Joe Higashi,Primary,FATAL FURY Series,★,,1,5543,3270,2273,[none],✗
+1359,Kim Kaphwan,Support,FATAL FURY Series,★,,-1,Foot Attack ↑,✗,✗,✗,
+1360,Geese Howard,Support,FATAL FURY Series,★★★★,,-3,✓[7],✗,✗,✗,
+1361,Ryo Sakazaki,Primary,Art of Fighting Series,★★★,,3,8647,4781,3534,Fist Attack ↑,✗
+1362,Kyo Kusanagi,Primary,THE KING OF FIGHTERS Series,★★★,,2,9755,4967,3902,Fire Attack ↑,✗
+1363,Iori Yagami,Primary,THE KING OF FIGHTERS Series,★★★,,2,9224,5322,3548,Speed ↑,✗
+1364,Haohmaru,Primary,SAMURAI SHODOWN Series,★★★,,0,10888,5989,3910,Sword Attack ↑,✗
+1365,Nakoruru,Support,SAMURAI SHODOWN Series,★★,,-1,Air Attack ↑,✗,✗,✗,
+1366,Athena Asamiya,Support,Psycho Soldier,★★★,,-2,✓[7],✗,✗,✗,
+1367,Ralf & Clark,Primary,Ikari Warriors Series,★★,,1,7782,4468,2738,Shooting Items Power ↑,✗
+1368,Zacian & Zamazenta,Primary,Pokémon Series,★★★★,,3,11495,5225,5225,Sword Attack ↑,✗
+1369,"Grookey, Scorbunny, & Sobble",Primary,Pokémon Series,★★★,,2,9349,5189,4160,[none],✗
+1370,Corviknight,Support,Pokémon Series,★★,,-1,Air Defense ↑,✗,✗,✗,
+1371,Morpeko,Support,Pokémon Series,★,,-1,✓,✗,✗,✗,
+1372,Wesker,Primary,Resident Evil Series,★★★,,3,8775,5485,2953,Fist Attack ↑,✗
+1373,Leon,Primary,Resident Evil Series,★★,,2,7067,3534,3197,Item Throw ↑,✗
+1374,Chris,Primary,Resident Evil Series,★★,,2,7128,3630,2970,Shooting Items Power ↑,✗
+1375,Jill,Support,Resident Evil Series,★,,-1,Lightweight,✗,✗,✗,
+1376,ASTRAL CHAIN Hero (Female),Primary,ASTRAL CHAIN,★★★,,2,9755,5233,3636,Sword Attack ↑,✗
+1377,ASTRAL CHAIN Hero (Male),Primary,ASTRAL CHAIN,★★★,,2,9578,5100,3769,Shooting Items Power ↑,✗
+1378,Kyle,Support,ASTRAL CHAIN,★★,,-1,Trade-Off Attacks ↑,✗,✗,✗,
+1379,Lappy,Support,ASTRAL CHAIN,★,,-1,✓,✗,✗,✗,
+1382,Edelgard,Primary,Fire Emblem Series,★★,,1,7760,2832,4928,Can Be Enhanced at Lv. 99,✗
+1383,Edelgard - Five Years Later,Primary,Fire Emblem Series,★★★,,1,11826,3754,6530,Armor Knight,✗
+1384,Dimitri (Fire Emblem),Primary,Fire Emblem Series,★★,,2,7206,4900,2306,Can Be Enhanced at Lv. 99,✗
+1385,Dimitri - Five Years Later (Fire Emblem),Primary,Fire Emblem Series,★★★,,2,10646,6582,3097,Hyper Smash Attacks,✗
+1386,Claude,Primary,Fire Emblem Series,★★,,3,6652,3193,3459,Can Be Enhanced at Lv. 99,✗
+1387,Claude - Five Years Later,Primary,Fire Emblem Series,★★★,,3,10436,4356,4719,Weapon Attack & Move Speed ↑,✗
+1388,Sothis,Support,Fire Emblem Series,★★★★,,-3,Critical-Health Healing ↑ ↑,✗,✗,✗,
+1389,Rhea,Primary,Fire Emblem Series,★★★,,3,8813,4698,3617,Magic Attack ↑,✗
+1390,Seteth,Support,Fire Emblem Series,★★,,-1,Air Attack ↑,✗,✗,✗,
+1391,Dorothea,Support,Fire Emblem Series,★,,-1,✓[7],✗,✗,✗,
+1392,Ingrid,Support,Fire Emblem Series,★,,-1,✓[7],✗,✗,✗,
+1393,Hilda (Fire Emblem),Support,Fire Emblem Series,★,,-1,✓[7],✗,✗,✗,
+1394,Kunio,Primary,River City Series,★★★,,0,9608,5590,3649,Battering Items Power ↑,✗
+1395,Riki (River City),Primary,River City Series,★★,,0,5962,3497,2236,Fist Attack ↑,✗
+1396,Goda,Support,River City Series,★,,-2,Instadrop,✗,✗,✗,
+1397,Ryuichi & Ryuji,Primary,River City Series,★★★,,3,7475,3342,3846,Foot Attack ↑,✗
+1398,Cuphead,Primary,Cuphead,★★★,,1,9715,4948,4048,Shooting Items Power ↑,✗
+1399,Mugman,Primary,Cuphead,★★★,,1,9535,4723,4273,Jump ↑,✗
+1400,The Devil (Cuphead),Support,Cuphead,★★,,-2,Energy Shot Attack/Resistance ↑,✗,✗,✗,
+1401,King Dice,Support,Cuphead,★,,-1,✓,✗,✗,✗,
+1402,Lotus,Primary,Warframe,★★,,3,6362,2386,3976,Can Be Enhanced at Lv. 99,✗
+1403,Natah,Primary,Warframe,★★★,,3,9523,3434,5723,Transformation Duration ↑,✗
+1404,Ring Fit Trainees,Primary,Ring Fit Adventure,★★★,,2,9214,4740,4120,Fist Attack ↑,✗
+1405,Dragaux,Primary,Ring Fit Adventure,★★★,,1,9787,4427,4894,Weight ↑ ↑,✗
+1406,Ring,Support,Ring Fit Adventure,★★,,-1,Physical Attack ↑,✗,✗,✗,
+1407,Orville & Wilbur,Support,Animal Crossing Series,★★★,,-1,✓,✗,✗,✗,
+1408,C.J.,Support,Animal Crossing Series,★★,,-1,✓,✗,✗,✗,
+1409,Flick,Primary,Animal Crossing Series,★★,,2,7051,4257,2395,Strong Throw,✗
+1410,Daisy Mae,Support,Animal Crossing Series,★,,-1,Lip's Stick Equipped,✗,✗,✗,
+1411,Duran & Angela,Support,Mana Series,★★★,,-2,✓,✗,✗,✗,
+1412,Kevin & Charlotte,Support,Mana Series,★★★,,-2,✓,✗,✗,✗,
+1413,Hawkeye & Riesz,Support,Mana Series,★★★,,-1,✓,✗,✗,✗,
+1415,Master Mummy,Primary,ARMS,★★,,1,7638,2414,4792,Strong Throw,✗
+1416,Mechanica,Support,ARMS,★★,,-2,Weapon Resist ↑,✗,✗,✗,
+1417,Byte & Barq,Primary,ARMS,★,,3,5387,2419,2569,Water Weakness,✗
+1418,Kid Cobra,Primary,ARMS,★★★,,2,9223,5499,3370,Speed ↑,✗
+1419,Helix,Support,ARMS,★,,-1,Transformation Duration ↑,✗,✗,✗,
+1420,Max Brass,Support,ARMS,★★★★,,-3,✓[7],✗,✗,✗,
+1421,Alfyn & Therion,Support,OCTOPATH TRAVELER,★★★,,-2,✓,✗,✗,✗,
+1422,Tressa & Cyrus,Primary,OCTOPATH TRAVELER,★★★,,3,8413,5080,2857,Magic Attack ↑,✗
+1423,H'aanit & Ophilia,Support,OCTOPATH TRAVELER,★★★,,-2,Chance of Double Final Smash,✗,✗,✗,
+1424,Olberic & Primrose,Support,OCTOPATH TRAVELER,★★★,,-2,✓,✗,✗,✗,
+1425,Peach (Paper Mario: The Origami King),Support,Paper Mario Series,★,,-1,✓,✗,✗,✗,
+1426,Olivia,Support,Paper Mario Series,★★,,-1,✓,✗,✗,✗,
+1427,King Olly,Primary,Paper Mario Series,★★★,,3,8869,4967,3902,[none],✗
+1430,Zombie,Primary,Minecraft Series,★,,0,6737,4276,2202,Fire Weakness,✗
+1431,Creeper,Primary,Minecraft Series,★★,,1,7926,4828,2378,Fire Attack ↑,✗
+1432,Skeleton,Support,Minecraft Series,★★,,-1,Shooting Attack ↑,✗,✗,✗,
+1433,Slime (Minecraft),Support,Minecraft Series,★★,,-1,✓[7],✗,✗,✗,
+1434,Enderman,Primary,Minecraft Series,★★★,,2,10156,5548,3856,Water Weakness,✗
+1435,Villager & Iron Golem,Primary,Minecraft Series,★★★,,2,8953,3463,4984,Strong Throw,✗
+1436,Ghast,Support,Minecraft Series,★★,,-1,Air Attack ↑,✗,✗,✗,
+1437,Piglin,Support,Minecraft Series,★★,,-1,✓[7],✗,✗,✗,
+1438,Ender Dragon,Support,Minecraft Series,★★★★,,-3,✓[7],✗,✗,✗,
+1440,Tifa,Primary,FINAL FANTASY Series,★★★,,2,9224,5322,3584,Fist Attack ↑,✗
+1441,Barret,Primary,FINAL FANTASY Series,★★,,1,7639,3063,4144,Weight ↑,✗
+1442,Aerith,Support,FINAL FANTASY Series,★★★,,-2,Autoheal,✗,✗,✗,
+1443,Red XIII,Primary,FINAL FANTASY Series,★★,,2,6918,3725,2927,Speed ↑,✗
+1444,Cid,Primary,FINAL FANTASY Series,★,,2,4429,2194,1985,Jump ↑,✗
+1445,Cait Sith,Support,FINAL FANTASY Series,★,,-1,Transformation Duration ↑,✗,✗,✗,
+1446,Yuffie,Support,FINAL FANTASY Series,★★,,-1,✓[7],✗,✗,✗,
+1447,Vincent,Primary,FINAL FANTASY Series,★★,,3,6584,3506,2591,Shooting Items Power ↑,✗
+1448,The Turks & Rufus Shinra,Support,FINAL FANTASY Series,★★★,,-1,Trade-Off Ability ↑,✗,✗,✗,
+1449,Bahamut ZERO,Support,FINAL FANTASY Series,★★★★,,-2,✓[7],✗,✗,✗,
+1450,Chocobo & Moogle,Primary,FINAL FANTASY Series,★,,2,4576,2090,2310,Speed ↑,✗
+1451,Shiva,Support,FINAL FANTASY Series,★★★,,-2,Ice-Floor Immunity,✗,✗,✗,
+1452,Ifrit,Primary,FINAL FANTASY Series,★★★,,1,10366,5890,3534,Fire Attack ↑,✗
+1453,Diminutive Guardian,Support,The Legend of Zelda Series,★,,-1,Improved Escape,✗,✗,✗,
+1454,Impa (Age of Calamity),Primary,The Legend of Zelda Series,★★★,,3,8730,4781,3534,Item Throw ↑,✗
+1455,Master Kohga,Primary,The Legend of Zelda Series,★★,,1,7638,4576,2630,Weight ↑,✗
+1456,Seth & Gloria,Primary,Bravely Default Series,★★★,,3,8860,3278,5582,[none],✗
+1457,Elvis & Adelle,Support,Bravely Default Series,★★,,-1,Critical-Health Stats ↑,✗,✗,✗,
+1460,Rex (Master Driver),Primary,Xenoblade Chronicles Series,★★★★,,3,11881,5436,5773,Critical-Health Stats ↑,✗
+1461,Lora,Support,Xenoblade Chronicles Series,★★,,-1,Physical Attack ↑,✗,✗,✗,
+1462,Amalthus,Support,Xenoblade Chronicles Series,★★★,,-2,✓[7],✗,✗,✗,
+1463,Jin,Primary,Xenoblade Chronicles Series,★★★,,2,9700,6016,3311,Speed ↑,✗
+1464,Malos,Primary,Xenoblade Chronicles Series,★★★★,,1,11028,7900,2704,Battering Items Power ↑,✗
+1465,Pneuma,Support,Xenoblade Chronicles Series,★★★★,,-2,Critical Healing & Metal,✗,✗,✗,
+1466,Sophia,Primary,Persona Series,★★★,,2,10238,4607,5631,[none],✗
+1467,Arthur,Primary,Ghosts 'n Goblins Series,★★★,,1,10012,6866,2670,Item Throw ↑,✗
+1468,Palico,Support,MONSTER HUNTER Series,★,,-1,Ramblin' Evil Mushroom Equipped,✗,✗,✗,
+1469,Palamute,Primary,MONSTER HUNTER Series,★★,,3,6340,3262,2835,Speed ↑,✗
+1470,Magnamalo,Primary,MONSTER HUNTER Series,★★★,,1,9801,5325,4099,Fist Attack ↑,✗
+1471,Fury Bowser,Primary,Super Mario Series,★★★★,,2,11990,7085,3815,Fire Attack ↑,✗
+1472,Giga Cat Mario,Primary,Super Mario Series,★★,,2,7694,4029,3230,Jump ↑,✗
+1473,Kittens,Support,Super Mario Series,★,,-1,Lightweight,✗,✗,✗,
+1476,Heihachi Mishima,Primary,Tekken Series,★★★★,,2,10604,6009,4090,Fist & Foot Attack ↑,✗
+1477,Jin Kazama,Primary,Tekken Series,★★★,,2,9424,4948,4476,Can Be Enhanced at Lv. 99,✗
+1478,Devil Jin,Primary,Tekken Series,★★★★,,2,11843,5922,4377,Additional Midair Jump,✗
+1479,Kuma & Panda,Support,Tekken Series,★,,-1,Impact Run,✗,✗,✗,
+1480,Nina Williams,Support,Tekken Series,★★,,-1,✓[7],✗,✗,✗,
+1481,King & Armor King,Primary,Tekken Series,★★,,3,6475,4124,1985,Strong Throw,✗
+1482,Ling Xiaoyu,Primary,Tekken Series,★★,,2,6917,3392,3259,Speed ↑,✗
+1483,Paul Phoenix & Marshall Law,Primary,Tekken Series,★★,,2,6918,3659,2993,Foot Attack ↑,✗
+1484,Yoshimitsu,Primary,Tekken Series,★★,,3,7053,4008,2404,Sword Attack ↑,✗
+1485,Jack-7,Primary,Tekken Series,★,,1,5249,2322,2726,Fist Attack ↑,✗
+1486,Asuka Kazama,Support,Tekken Series,★,,-1,Lightweight,✗,✗,✗,
+1487,Razewing Ratha,Primary,MONSTER HUNTER Series,★★★,,3,9436,5963,2616,Fire Attack ↑,✗
+1488,Sakuna,Primary,Sakuna: Of Rice and Ruin,★★★,,2,9242,5599,3288,Battering Items Power ↑,✗
+1489,Kokorowa,Support,Sakuna: Of Rice and Ruin,★★,,-1,Weapon Attack ↑,✗,✗,✗,
+1490,Tama,Support,Sakuna: Of Rice and Ruin,★,,-1,✓,✗,✗,✗,
+1491,Mario (Mario Golf: Super Rush),Primary,Mario Golf: Super Rush,★★★,,2,9152,4576,4224,Speed ↑,✗
+1492,Luigi (Mario Golf: Super Rush),Primary,Mario Golf: Super Rush,★★,,2,6904,3187,3452,Battering Items Power ↑,✗
+1493,Peach (Mario Golf: Super Rush),Support,Mario Golf: Super Rush,★★,,-1,Battering Items ↑,✗,✗,✗,
+1494,Travis Touchdown,Primary,No more Heroes Series,★★,,2,7507,4354,3153,Can Be Enhanced at Lv. 99,✗
+1495,Full-Armor Travis (Full Green Mode),Primary,No more Heroes Series,★★★,,2,9817,5545,3545,Made of Metal,✗
+1496,FU (Jess-Baptiste VI),Support,No more Heroes Series,★★★,,-1,Undamaged Attack & Speed ↑,✗,✗,✗,
+1497,Samus (Metroid Dread),Primary,Metroid Series,★★★,,3,9265,5019,3560,Shooting Items Power ↑,✓[9]
+1498,E.M.M.I.,Primary,Metroid Series,★★★,,2,9059,5967,2744,Speed ↑,✓[9]
+1499,Chozo Soldier,Support,Metroid Series,★★,,-1,Battering Items ↑,✗,✗,✗,
+1505,Riku,Primary,KINGDOM HEARTS Series,★★★,,2,10259,5876,3451,Sword Attack ↑,✗
+1506,Kairi,Support,KINGDOM HEARTS Series,★,,-1,Critical-Health Defense ↑,✗,✗,✗,
+1507,Roxas,Support,KINGDOM HEARTS Series,★★★★,,-3,✓[7],✗,✗,✗,
+1508,Axel,Primary,KINGDOM HEARTS Series,★★,,1,8021,4073,2589,Fire Attack ↑,✗
+1509,Xion,Support,KINGDOM HEARTS Series,★★,,-1,Trade-Off Attacks ↑,✗,✗,✗,
+1510,Terra,Primary,KINGDOM HEARTS Series,★★,,1,7807,4992,2515,Battering Items Power ↑,✗
+1511,Ventus,Primary,KINGDOM HEARTS Series,★★,,2,7274,3393,3602,Speed ↑,✗
+1512,Aqua,Primary,KINGDOM HEARTS Series,★★★,,3,9005,2931,5565,Magic Attack ↑,✗
+1513,Evil Ryu,Primary,Street Fighter Series,★★★★,,0,12068,8123,3481,Fist Attack ↑,✗
+1514,Rauru,Support,The Legend of Zelda Series,★★★★,,-1,Special-Move Power ↑,✗,✗,✗,
+1515,Deep Cut,Primary,Splatoon Series,★★★,,2,10073,5363,3964,Water Attack ↑,✗
+1516,Noah & Mio,Primary,[sic],★★★,,3,9179,4810,4016,Battering Items Power ↑,✗
+1517,Oatchi,Support,Pikmin Series,★★★,,-1,Shield Damage ↑,✗,✗,✗,
+1518,The 13 Sentinel Pilots,Primary,[sic],★★★,,3,9268,4328,4416,Weight ↑,✗
+1519,"Power Pro-Kun, Aoi Hayakawa, & Mamoru Ikari",Primary,eBASEBALL: POWER PROS,★★★,,2,9517,4759,4392,Battering Items Power ↑,✗
+1520,Zagreus,Primary,[sic],★★★,,1,10695,6515,3208,Sword Attack ↑,✗
+1521,Koraidon & Miraidon,Primary,Pokémon Series,★★★★,,3,10403,7102,2901,Speed ↑,✗
+1522,Ogerpon,Primary,Pokémon Series,★★★,,1,10209,4716,5007,Item Throw ↑,✗
+1523,Terapagos,Primary,Pokémon Series,★★★,,2,9700,3386,5765,Weight ↑,✗
+1524,"Sprigatito, Fuecoco, & Quaxly",Support,Pokémon Series,★★,,-1,Critical-Health Stats ↑,✗,✗,✗,
+1525,Peach & Stella,Primary,Super Mario Series,★★★★,,2,11024,3380,7020,Jump ↑,✗
+1526,Elephant Mario,Support,Super Mario Series,★★★,,-2,Slow Super Armor,✗,✗,✗,
+1527,Swordfighter Peach,Primary,Super Mario Series,★★,,1,8178,4201,3234,Sword Attack ↑,✗
+1528,Wonder Flower & Talking Flower,Support,Super Mario Series,★,,-1,Fire Flower Equipped,✗,✗,✗,
